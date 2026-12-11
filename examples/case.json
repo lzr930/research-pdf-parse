@@ -1,0 +1,14 @@
+{
+  "case_id": "example-two-column",
+  "task": "What is the apparent activation energy of the reaction, and what evidence supports it?",
+  "input": {
+    "pdf": "bench/cases/two_column.pdf"
+  },
+  "output_contract": [
+    "answer",
+    "fields",
+    "citations",
+    "status",
+    "uncertainty"
+  ]
+}

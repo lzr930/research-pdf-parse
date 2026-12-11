@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Abstract",
+    "level": 1,
+    "block": "p1-b4",
+    "page": 1,
+    "bbox": [
+      56.0,
+      176.95,
+      96.55,
+      188.11
+    ],
+    "char_count": 1174,
+    "depth": 0
+  },
+  {
+    "title": "2. Experimental Methods",
+    "level": 1,
+    "block": "p1-b11",
+    "page": 1,
+    "bbox": [
+      56.0,
+      456.65,
+      185.47,
+      468.92
+    ],
+    "char_count": 322,
+    "depth": 0
+  },
+  {
+    "title": "3. Results and Discussion",
+    "level": 1,
+    "block": "p2-b15",
+    "page": 2,
+    "bbox": [
+      56.0,
+      80.04,
+      192.18,
+      92.32
+    ],
+    "char_count": 347,
+    "depth": 0
+  },
+  {
+    "title": "Acknowledgements",
+    "level": 1,
+    "block": "p2-b18",
+    "page": 2,
+    "bbox": [
+      56.0,
+      260.15,
+      149.84,
+      271.31
+    ],
+    "char_count": 327,
+    "depth": 0
+  }
+]

@@ -1,0 +1,170 @@
+{
+  "schema": "characterization/v1",
+  "subject": "research-pdf-parse skill",
+  "note": "No paper is reproduced here. The reference values are the ground truth authored in bench/make_cases.py; the baseline column is PyMuPDF's own get_text(), which is what an agent without this skill does.",
+  "envelope": [
+    {
+      "axis": "layout",
+      "supported": [
+        "single column",
+        "two column",
+        "spanning headings",
+        "mixed spanning/column bands"
+      ],
+      "not_supported": [
+        "three or more columns with unequal widths",
+        "rotated or landscape tables",
+        "handwriting"
+      ]
+    },
+    {
+      "axis": "text layer",
+      "supported": [
+        "born-digital with ToUnicode"
+      ],
+      "limited": [
+        "broken ToUnicode: characters are kept verbatim, not repaired"
+      ]
+    },
+    {
+      "axis": "ocr",
+      "supported": [
+        "tesseract via PyMuPDF or pytesseract, if installed"
+      ],
+      "not_supported": [
+        "no engine installed: pages are reported unread"
+      ]
+    },
+    {
+      "axis": "tables",
+      "supported": [
+        "ruled tables, merged cells, two-level headers"
+      ],
+      "not_supported": [
+        "borderless tables",
+        "tables that are images"
+      ]
+    },
+    {
+      "axis": "size",
+      "supported": [
+        "up to a few hundred pages in one pass"
+      ],
+      "note": "linear in page count; 2 pages of the corpus parse in well under a second"
+    }
+  ],
+  "failure_modes": [
+    {
+      "id": "no-text-layer-no-ocr",
+      "detect": "per-page character count < 30 and no engine",
+      "behaviour": "page reported under uncertainty[] as no-text-layer, text omitted",
+      "verified": "bench/cases/scanned.pdf"
+    },
+    {
+      "id": "encrypted-pdf",
+      "detect": "pymupdf.is_encrypted",
+      "behaviour": "empty password attempted; on failure status=failed with the reason",
+      "verified": "unit path in pdfparse._refusal"
+    },
+    {
+      "id": "borderless-table",
+      "detect": "find_tables returns no ruling",
+      "behaviour": "region stays in the body flow; no table object is invented",
+      "verified": "not in corpus - stated as a limit rather than claimed as working"
+    },
+    {
+      "id": "caption-without-object",
+      "detect": "caption block with no nearby table/figure",
+      "behaviour": "listed in caption_issues[] and uncertainty[]",
+      "verified": "results/table_merged/result.json path"
+    },
+    {
+      "id": "three-column",
+      "detect": "more than one gutter",
+      "behaviour": "falls back to XY-cut; order may band-interleave",
+      "verified": "not in corpus - stated as a limit"
+    }
+  ],
+  "deviations_from_paper": [
+    {
+      "claim": "two-column reading order recovered exactly",
+      "metric": "exact_match",
+      "reference_value": "S01..S10 in order",
+      "actual_value": "01020304050607080910",
+      "score": 1.0,
+      "explanation": "paragraph markers recovered in the intended order; inversions=0, adjacency_errors=0",
+      "evidence_artifact": "results/two_column/result.json"
+    },
+    {
+      "claim": "naive baseline reading order",
+      "metric": "exact_match",
+      "reference_value": "S01..S10 in order",
+      "actual_value": "01030402050607091008",
+      "score": 0.0,
+      "explanation": "same page, same PDF, `page.get_text('text')` only. inversions=4, adjacency_errors=5",
+      "evidence_artifact": "bench/report/benchmark.json"
+    },
+    {
+      "claim": "running head excluded from body text",
+      "metric": "exact_match",
+      "reference_value": "absent",
+      "actual_value": "absent",
+      "score": 1.0,
+      "explanation": "journal line repeats in the top margin on every page",
+      "evidence_artifact": "results/two_column/result.json"
+    },
+    {
+      "claim": "table cell grid recovered",
+      "metric": "exact_match",
+      "reference_value": "30/30 cells",
+      "actual_value": "30/30 cells",
+      "score": 1.0,
+      "explanation": "merged two-level header, 5x6 grid; compared cell by cell after glyph-variant normalisation",
+      "evidence_artifact": "results/table_merged/tables/p1-t1.csv"
+    },
+    {
+      "claim": "equations keep their symbols and their number",
+      "metric": "exact_match",
+      "reference_value": 3,
+      "actual_value": 3,
+      "score": 1.0,
+      "explanation": "greek letters, relational signs and the right-aligned label re-attached on the same baseline",
+      "evidence_artifact": "results/equations/result.json"
+    },
+    {
+      "claim": "section hierarchy and bibliography split",
+      "metric": "exact_match",
+      "reference_value": "6 sections, 4 references, 1 footnote",
+      "actual_value": "5 sections, 4 references, 1 footnote",
+      "score": 0.5,
+      "explanation": "levels compared element by element; raw text has no section objects, no reference split, no footnote objects",
+      "evidence_artifact": "results/sections_refs/sections.json"
+    },
+    {
+      "claim": "image-only page reported as unread, not invented",
+      "metric": "exact_match",
+      "reference_value": 0,
+      "actual_value": 0,
+      "score": 1.0,
+      "explanation": "status=failed; uncertainty=no-text-layer; baseline emitted 0 characters of nothing",
+      "evidence_artifact": "results/scanned/result.json"
+    }
+  ],
+  "selfcheck": {
+    "passed": true
+  },
+  "backend": {
+    "python": "3.13.14",
+    "pymupdf": "2.2",
+    "pdfplumber": true,
+    "pypdf": false,
+    "pillow": true,
+    "numpy": true,
+    "ocr": {
+      "pytesseract": false,
+      "rapidocr_onnxruntime": false,
+      "easyocr": false
+    },
+    "tables": "pymupdf.find_tables"
+  }
+}

@@ -1,0 +1,9 @@
+# Generated at run time by bench/make_cases.py; never checked in (binary + size)
+bench/cases/*.pdf
+
+# Per-run artifacts of the dev loop; the shipped copy lives in results/
+bench/runs/
+parse_out/
+__pycache__/
+*.pyc
+.DS_Store

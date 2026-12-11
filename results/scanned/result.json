@@ -1,0 +1,145 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "generator": {
+    "name": "research-pdf-parse",
+    "version": "1.2.0",
+    "run_at": "2026-12-11T05:24:37+00:00"
+  },
+  "case_id": "scanned",
+  "input": {
+    "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\scanned.pdf",
+    "sha256": "811ecbb611aecd07bc89c551f847eb73949ce0e68ee5276ea13e3ea32f8a754b",
+    "bytes": 11602687,
+    "backend": {
+      "python": "3.13.14",
+      "pymupdf": "2.2",
+      "pdfplumber": true,
+      "pypdf": false,
+      "pillow": true,
+      "numpy": true,
+      "ocr": {
+        "pytesseract": false,
+        "rapidocr_onnxruntime": false,
+        "easyocr": false
+      },
+      "tables": "pymupdf.find_tables"
+    }
+  },
+  "status": "failed",
+  "status_reason": "no readable text on any page",
+  "document": {
+    "page_count": 1,
+    "language_guess": "unknown",
+    "body_font_size": 10.0,
+    "columns_per_page": [
+      1
+    ],
+    "page_sizes": [
+      [
+        595.0,
+        842.0
+      ]
+    ],
+    "origins": [
+      {
+        "page": 1,
+        "origin": "text"
+      }
+    ],
+    "metadata": {
+      "page_count": 1,
+      "encrypted": false,
+      "pdf_version": null,
+      "producer": "",
+      "creator": ""
+    }
+  },
+  "structure": {
+    "title": null,
+    "title_block": null,
+    "authors": [],
+    "affiliations": [],
+    "abstract": null,
+    "keywords": [],
+    "sections": [],
+    "section_tree": [],
+    "references": {
+      "count": 0,
+      "found": false,
+      "entries": []
+    }
+  },
+  "running_heads_removed": [],
+  "blocks": [],
+  "tables": [],
+  "figures": [
+    {
+      "id": "p1-fig1",
+      "page": 1,
+      "bbox": [
+        0.0,
+        0.04,
+        595.0,
+        841.96
+      ],
+      "width_px": 1653,
+      "height_px": 2339,
+      "kind": "raster-image"
+    }
+  ],
+  "equations": [],
+  "footnotes": [],
+  "caption_issues": [],
+  "provenance": {
+    "method": "pymupdf spans -> spanning-element band split -> column-major order inside each band -> column-aware paragraph merge (XY-cut fallback)",
+    "page_furniture_rule": "line in top/bottom 8.5% margin band whose digit-collapsed shape repeats on >=40% of pages (or is a bare folio)",
+    "table_rule": "pymupdf find_tables; cross-page continuation merged on matching column geometry",
+    "order_unit": "block ids are stable within a run and carry page + bbox"
+  },
+  "uncertainty": [
+    {
+      "page": 1,
+      "code": "no-text-layer",
+      "detail": "page has no text layer and OCR is unavailable (no-ocr-engine); page contents are NOT reproduced",
+      "severity": "high"
+    }
+  ],
+  "qc": {
+    "pages_with_text": 0,
+    "pages_total": 1,
+    "characters": 0,
+    "blocks": 0,
+    "blocks_by_kind": {},
+    "tables": 0,
+    "figures": 1,
+    "equations": 0,
+    "footnotes": 0,
+    "running_heads_removed": 0,
+    "two_column_pages": 0,
+    "column_switches": 0,
+    "empty_blocks": [],
+    "checks": [
+      {
+        "id": "every-block-has-page-and-bbox",
+        "pass": true
+      },
+      {
+        "id": "no-empty-block",
+        "pass": true
+      },
+      {
+        "id": "reading-order-is-monotonic",
+        "pass": true
+      },
+      {
+        "id": "no-running-head-in-body",
+        "pass": true
+      },
+      {
+        "id": "single-block-columns-only",
+        "pass": true
+      }
+    ]
+  },
+  "plain_text": ""
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "title": "1.1 Background",
+    "level": 2,
+    "block": "p1-b6",
+    "page": 1,
+    "bbox": [
+      56.0,
+      204.3,
+      134.7,
+      216.02
+    ],
+    "char_count": 173,
+    "depth": 0
+  },
+  {
+    "title": "1.2 Scope of this work",
+    "level": 2,
+    "block": "p1-b8",
+    "page": 1,
+    "bbox": [
+      56.0,
+      258.6,
+      166.73,
+      270.32
+    ],
+    "char_count": 147,
+    "depth": 0
+  },
+  {
+    "title": "2. Methods",
+    "level": 1,
+    "block": "p1-b10",
+    "page": 1,
+    "bbox": [
+      56.0,
+      311.54,
+      118.62,
+      324.93
+    ],
+    "char_count": 130,
+    "depth": 0
+  },
+  {
+    "title": "2.1 Apparatus",
+    "level": 2,
+    "block": "p1-b12",
+    "page": 1,
+    "bbox": [
+      56.0,
+      368.7,
+      125.38,
+      380.42
+    ],
+    "char_count": 117,
+    "depth": 1
+  },
+  {
+    "title": "References",
+    "level": 1,
+    "block": "p1-b14",
+    "page": 1,
+    "bbox": [
+      56.0,
+      436.55,
+      115.29,
+      448.82
+    ],
+    "char_count": 534,
+    "depth": 0
+  }
+]

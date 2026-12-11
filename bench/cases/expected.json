@@ -1,0 +1,142 @@
+{
+  "generator": "bench/make_cases.py",
+  "font": "C:/Windows/Fonts/arial.ttf",
+  "cases": [
+    {
+      "file": "two_column.pdf",
+      "kind": "two-column-interleaved",
+      "expected_order": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10"
+      ],
+      "running_head": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "expected_title": "Column-interleaving in Layout Extraction: A Controlled Study",
+      "sections": [
+        "Abstract",
+        "2. Experimental Methods",
+        "3. Results and Discussion",
+        "Acknowledgements"
+      ]
+    },
+    {
+      "file": "table_merged.pdf",
+      "kind": "table-merged-header",
+      "expected_table_rows": [
+        [
+          "Sample",
+          "Pretreatment",
+          "",
+          "Rate",
+          "Selectivity"
+        ],
+        [
+          "",
+          "T (K)",
+          "Gas",
+          "mol g-1 s-1",
+          "%"
+        ],
+        [
+          "S1",
+          "573",
+          "O2",
+          "1.4e-4",
+          "92"
+        ],
+        [
+          "S2",
+          "573",
+          "O2",
+          "1.3e-4",
+          "91"
+        ],
+        [
+          "S3",
+          "673",
+          "O2",
+          "2.1e-4",
+          "88"
+        ],
+        [
+          "S4",
+          "673",
+          "H2",
+          "0.7e-4",
+          "95"
+        ]
+      ],
+      "expected_merges": [
+        {
+          "row": 0,
+          "col": 1,
+          "colspan": 2
+        }
+      ],
+      "expected_header_rows": 2,
+      "expected_caption_prefix": "Table 1."
+    },
+    {
+      "file": "equations.pdf",
+      "kind": "equations-greek",
+      "expected_equations": [
+        {
+          "body": "E = m c^2",
+          "number": "1"
+        },
+        {
+          "body": "α + β = γ  ·  ΔH",
+          "number": "2"
+        },
+        {
+          "body": "k = A exp(-Ea / R T)   ≤  k max",
+          "number": "3"
+        }
+      ]
+    },
+    {
+      "file": "sections_refs.pdf",
+      "kind": "single-column-structure",
+      "expected_sections": [
+        {
+          "level": 1,
+          "title": "1. Introduction"
+        },
+        {
+          "level": 2,
+          "title": "1.1 Background"
+        },
+        {
+          "level": 2,
+          "title": "1.2 Scope of this work"
+        },
+        {
+          "level": 1,
+          "title": "2. Methods"
+        },
+        {
+          "level": 2,
+          "title": "2.1 Apparatus"
+        },
+        {
+          "level": 1,
+          "title": "References"
+        }
+      ],
+      "expected_references": 4,
+      "expected_footnotes": 1
+    },
+    {
+      "file": "scanned.pdf",
+      "kind": "image-only-page",
+      "note": "no text layer; a correct run must report the page as unread instead of inventing text"
+    }
+  ]
+}

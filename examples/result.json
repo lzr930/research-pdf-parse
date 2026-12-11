@@ -1,0 +1,41 @@
+{
+  "case_id": "example-two-column",
+  "skill": {
+    "name": "research-pdf-parse",
+    "version": "1.2.0",
+    "input_sha256": "b1894ae012aa14bce1c647408a1d2661159a3ca39bf9891ca5616f5eadadef75",
+    "pages": 2
+  },
+  "answer": "The apparent activation energy is 62 kJ per mole, with an interval of plus or minus 4 kJ per mole over five temperatures [p2-b17].",
+  "fields": {
+    "activation_energy_kJ_per_mol": 62,
+    "activation_energy_ci_kJ_per_mol": 4,
+    "temperature_points": 5
+  },
+  "citations": [
+    {
+      "claim": "activation energy and its confidence interval",
+      "blocks": [
+        "p2-b17"
+      ],
+      "page": 2,
+      "quote": "S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures."
+    }
+  ],
+  "status": "success",
+  "status_reason": "all pages parsed; remaining notes are informational",
+  "uncertainty": [
+    {
+      "page": 1,
+      "code": "caption-without-figure",
+      "detail": "Fig. 1. Artist's impression of the reactor used throughout.",
+      "severity": "low"
+    }
+  ],
+  "provenance": {
+    "method": "pymupdf spans -> spanning-element band split -> column-major order inside each band -> column-aware paragraph merge (XY-cut fallback)",
+    "parser_record": "bench/runs/two_column/result.json",
+    "note": "EXAMPLE OUTPUT - illustrates the interface, not a formal case result"
+  },
+  "example": true
+}

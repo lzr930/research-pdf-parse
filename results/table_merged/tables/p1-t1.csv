@@ -1,0 +1,6 @@
+Sample,Pretreatment,,Rate,Selectivity
+,T (K),Gas,mol g­1 s­1,%
+S1,573,O2,1.4e­4,92
+S2,573,O2,1.3e­4,91
+S3,673,O2,2.1e­4,88
+S4,673,H2,0.7e­4,95

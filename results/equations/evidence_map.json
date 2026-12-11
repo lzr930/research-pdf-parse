@@ -1,0 +1,48 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "note": "block id -> page for citation",
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "kind": "body",
+      "preview": "Journal of Synthetic Layout Studies, Vol. 12 (2026)"
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "kind": "heading",
+      "preview": "4. Kinetic Model"
+    },
+    {
+      "id": "p1-b3",
+      "page": 1,
+      "kind": "body",
+      "preview": "The rate law follows from the equilibrium assumption. Writing the mass balance for the surface intermediate gives the expressions below, where the symbols keep "
+    },
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "kind": "equation",
+      "preview": "E = m c^2 (1)"
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "kind": "equation",
+      "preview": "α + β = γ ꞏ ΔH (2)"
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "kind": "equation",
+      "preview": "k = A exp(­Ea / R T) ≤ k max (3)"
+    },
+    {
+      "id": "p1-b7",
+      "page": 1,
+      "kind": "body",
+      "preview": "Equation (2) is the only one that carries an entropy term; the others are isothermal and therefore depend on temperature through k alone."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "note": "block id -> page for citation",
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "kind": "title",
+      "preview": "Column­interleaving in Layout Extraction: A Controlled Study"
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "kind": "body",
+      "preview": "A. Author, B. Author and C. Author"
+    },
+    {
+      "id": "p1-b3",
+      "page": 1,
+      "kind": "authors",
+      "preview": "Department of Synthetic Chemistry, Example University, 1000 Example City, Country"
+    },
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "kind": "heading",
+      "preview": "Abstract"
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "kind": "abstract",
+      "preview": "Two­column journal pages are the most common layout in the physical sciences and the most common source of extraction error. When the content stream does not fo"
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "kind": "keywords",
+      "preview": "Keywords: layout analysis; reading order; two column; evaluation"
+    },
+    {
+      "id": "p1-b7",
+      "page": 1,
+      "kind": "body",
+      "preview": "S01 Surface reconstruction of the catalyst was measured after each cycle by X­ray photoelectron spectroscopy. The binding energy of the metal centre shifted by "
+    },
+    {
+      "id": "p1-b8",
+      "page": 1,
+      "kind": "body",
+      "preview": "S02 The shift is reproducible across three independent batches, and the standard deviation of the fitted peak position stays below 0.05 eV, so the effect is wel"
+    },
+    {
+      "id": "p1-b9",
+      "page": 1,
+      "kind": "body",
+      "preview": "S03 Reaction rates were extracted from the differential reactor at conversion below five percent so that the plug flow assumption holds over the whole bed lengt"
+    },
+    {
+      "id": "p1-b10",
+      "page": 1,
+      "kind": "body",
+      "preview": "S04 Selectivity toward the desired product exceeds ninety percent for every sample, and no sintering is visible in the electron micrographs taken after twenty h"
+    },
+    {
+      "id": "p1-b11",
+      "page": 1,
+      "kind": "heading",
+      "preview": "2. Experimental Methods"
+    },
+    {
+      "id": "p1-b12",
+      "page": 1,
+      "kind": "body",
+      "preview": "S05 A control sample kept under inert atmosphere shows no shift at all, which rules out beam damage as the origin of the observation."
+    },
+    {
+      "id": "p1-b13",
+      "page": 1,
+      "kind": "body",
+      "preview": "S06 Turnover frequencies normalised per surface metal atom cluster within a factor of 1.3, so the active site count is comparable."
+    },
+    {
+      "id": "p1-b14",
+      "page": 1,
+      "kind": "caption",
+      "preview": "Fig. 1. Artist's impression of the reactor used throughout."
+    },
+    {
+      "id": "p2-b15",
+      "page": 2,
+      "kind": "heading",
+      "preview": "3. Results and Discussion"
+    },
+    {
+      "id": "p2-b16",
+      "page": 2,
+      "kind": "body",
+      "preview": "S07 Kinetic orders were obtained by varying the partial pressure of each reactant while holding the others fixed, and fitting the logarithm of the rate against "
+    },
+    {
+      "id": "p2-b17",
+      "page": 2,
+      "kind": "body",
+      "preview": "S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures."
+    },
+    {
+      "id": "p2-b18",
+      "page": 2,
+      "kind": "heading",
+      "preview": "Acknowledgements"
+    },
+    {
+      "id": "p2-b19",
+      "page": 2,
+      "kind": "body",
+      "preview": "The authors thank the synthetic layout facility for beam time."
+    },
+    {
+      "id": "p2-b20",
+      "page": 2,
+      "kind": "body",
+      "preview": "S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface."
+    },
+    {
+      "id": "p2-b21",
+      "page": 2,
+      "kind": "body",
+      "preview": "S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study."
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "generator": {
+    "name": "research-pdf-parse",
+    "version": "1.2.0",
+    "run_at": "2026-12-11T05:24:34+00:00"
+  },
+  "case_id": "sections_refs",
+  "input": {
+    "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\sections_refs.pdf",
+    "sha256": "9c5b256f49c49603f00d71bcb4629baa10a41782689170f541ec6a45ec36e5a1",
+    "bytes": 2108814,
+    "backend": {
+      "python": "3.13.14",
+      "pymupdf": "2.2",
+      "pdfplumber": true,
+      "pypdf": false,
+      "pillow": true,
+      "numpy": true,
+      "ocr": {
+        "pytesseract": false,
+        "rapidocr_onnxruntime": false,
+        "easyocr": false
+      },
+      "tables": "pymupdf.find_tables"
+    }
+  },
+  "status": "success",
+  "status_reason": "all pages parsed; remaining notes are informational",
+  "document": {
+    "page_count": 1,
+    "language_guess": "latin",
+    "body_font_size": 9.5,
+    "columns_per_page": [
+      1
+    ],
+    "page_sizes": [
+      [
+        595.0,
+        842.0
+      ]
+    ],
+    "origins": [
+      {
+        "page": 1,
+        "origin": "text"
+      }
+    ],
+    "metadata": {
+      "page_count": 1,
+      "encrypted": false,
+      "pdf_version": null,
+      "producer": "",
+      "creator": ""
+    }
+  },
+  "structure": {
+    "title": "Structure Recovery in Single Column Articles",
+    "title_block": "p1-b2",
+    "authors": [
+      {
+        "text": "A. Author and B. Author, 1. Introduction",
+        "block": "p1-b3",
+        "page": 1,
+        "blocks": [
+          "p1-b3",
+          "p1-b4"
+        ]
+      }
+    ],
+    "affiliations": [],
+    "abstract": null,
+    "keywords": [],
+    "sections": [
+      {
+        "title": "1.1 Background",
+        "level": 2,
+        "block": "p1-b6",
+        "page": 1,
+        "bbox": [
+          56.0,
+          204.3,
+          134.7,
+          216.02
+        ],
+        "char_count": 173,
+        "depth": 0
+      },
+      {
+        "title": "1.2 Scope of this work",
+        "level": 2,
+        "block": "p1-b8",
+        "page": 1,
+        "bbox": [
+          56.0,
+          258.6,
+          166.73,
+          270.32
+        ],
+        "char_count": 147,
+        "depth": 0
+      },
+      {
+        "title": "2. Methods",
+        "level": 1,
+        "block": "p1-b10",
+        "page": 1,
+        "bbox": [
+          56.0,
+          311.54,
+          118.62,
+          324.93
+        ],
+        "char_count": 130,
+        "depth": 0
+      },
+      {
+        "title": "2.1 Apparatus",
+        "level": 2,
+        "block": "p1-b12",
+        "page": 1,
+        "bbox": [
+          56.0,
+          368.7,
+          125.38,
+          380.42
+        ],
+        "char_count": 117,
+        "depth": 1
+      },
+      {
+        "title": "References",
+        "level": 1,
+        "block": "p1-b14",
+        "page": 1,
+        "bbox": [
+          56.0,
+          436.55,
+          115.29,
+          448.82
+        ],
+        "char_count": 534,
+        "depth": 0
+      }
+    ],
+    "section_tree": [
+      {
+        "title": "1.1 Background",
+        "level": 2,
+        "block": "p1-b6",
+        "page": 1,
+        "bbox": [
+          56.0,
+          204.3,
+          134.7,
+          216.02
+        ],
+        "char_count": 173,
+        "children": [],
+        "blocks": [
+          "p1-b7"
+        ]
+      },
+      {
+        "title": "1.2 Scope of this work",
+        "level": 2,
+        "block": "p1-b8",
+        "page": 1,
+        "bbox": [
+          56.0,
+          258.6,
+          166.73,
+          270.32
+        ],
+        "char_count": 147,
+        "children": [],
+        "blocks": [
+          "p1-b9"
+        ]
+      },
+      {
+        "title": "2. Methods",
+        "level": 1,
+        "block": "p1-b10",
+        "page": 1,
+        "bbox": [
+          56.0,
+          311.54,
+          118.62,
+          324.93
+        ],
+        "char_count": 130,
+        "children": [
+          {
+            "title": "2.1 Apparatus",
+            "level": 2,
+            "block": "p1-b12",
+            "page": 1,
+            "bbox": [
+              56.0,
+              368.7,
+              125.38,
+              380.42
+            ],
+            "char_count": 117,
+            "children": [],
+            "blocks": [
+              "p1-b13"
+            ]
+          }
+        ],
+        "blocks": [
+          "p1-b11"
+        ]
+      },
+      {
+        "title": "References",
+        "level": 1,
+        "block": "p1-b14",
+        "page": 1,
+        "bbox": [
+          56.0,
+          436.55,
+          115.29,
+          448.82
+        ],
+        "char_count": 534,
+        "children": [],
+        "blocks": [
+          "p1-b15",
+          "p1-b16",
+          "p1-b17",
+          "p1-b18"
+        ]
+      }
+    ],
+    "references": {
+      "count": 4,
+      "found": true,
+      "entries": [
+        {
+          "number": "1",
+          "text": "A. Author, B. Author, Layout aware extraction of journal articles, Journal of Synthetic Layout Studies 11 (2025) 1­14.",
+          "page": 1,
+          "year": "2025",
+          "raw_lines": 2
+        },
+        {
+          "number": "2",
+          "text": "C. Author, Reading order recovery with recursive XY­cut, Proceedings of the Layout Workshop (2024) 33­41.",
+          "page": 1,
+          "year": "2024",
+          "raw_lines": 1
+        },
+        {
+          "number": "3",
+          "text": "D. Author, E. Author, Tables that cross a page break, Journal of Synthetic Layout Studies 12 (2026) 55­70.",
+          "page": 1,
+          "year": "2026",
+          "raw_lines": 2
+        },
+        {
+          "number": "4",
+          "text": "F. Author, A note on running heads and folios, Technical Report TR­99, Example University, 2023. 1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345.",
+          "page": 1,
+          "year": "2023",
+          "raw_lines": 2
+        }
+      ]
+    }
+  },
+  "running_heads_removed": [
+    {
+      "page": 1,
+      "text": "5",
+      "bbox": [
+        295.5,
+        804.76,
+        299.95,
+        813.69
+      ],
+      "role": "footer",
+      "rule": "page-number"
+    },
+    {
+      "shape": "#",
+      "sample": "5",
+      "occurrences": 1,
+      "pages": [
+        1
+      ],
+      "why": "page-number"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "bbox": [
+        56.0,
+        33.21,
+        224.71,
+        41.58
+      ],
+      "column": 0,
+      "order": 0,
+      "kind": "body",
+      "text": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "font_size": 7.5,
+      "bold": false,
+      "char_count": 51
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "bbox": [
+        56.0,
+        81.52,
+        401.52,
+        99.38
+      ],
+      "column": 0,
+      "order": 1,
+      "kind": "title",
+      "text": "Structure Recovery in Single Column Articles",
+      "font_size": 16.0,
+      "bold": true,
+      "char_count": 44
+    },
+    {
+      "id": "p1-b3",
+      "page": 1,
+      "bbox": [
+        56.0,
+        123.86,
+        150.95,
+        133.9
+      ],
+      "column": 0,
+      "order": 2,
+      "kind": "authors",
+      "text": "A. Author and B. Author",
+      "font_size": 9.0,
+      "bold": false,
+      "char_count": 23
+    },
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "bbox": [
+        56.0,
+        147.14,
+        139.22,
+        160.53
+      ],
+      "column": 0,
+      "order": 3,
+      "kind": "authors",
+      "text": "1. Introduction",
+      "font_size": 12.0,
+      "bold": true,
+      "char_count": 15,
+      "level": 1,
+      "extras": {
+        "number": "1"
+      }
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "bbox": [
+        56.0,
+        170.4,
+        437.98,
+        193.4
+      ],
+      "column": 0,
+      "order": 4,
+      "kind": "body",
+      "text": "Reading order is not a property of the text stream; it is a property of the page. A reader that ignores the page has to guess, and a guess that is wrong cannot be detected downstream.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 183
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "bbox": [
+        56.0,
+        204.3,
+        134.7,
+        216.02
+      ],
+      "column": 0,
+      "order": 5,
+      "kind": "heading",
+      "text": "1.1 Background",
+      "font_size": 10.5,
+      "bold": true,
+      "char_count": 14,
+      "level": 2,
+      "extras": {
+        "number": "1.1"
+      }
+    },
+    {
+      "id": "p1-b7",
+      "page": 1,
+      "bbox": [
+        56.0,
+        224.7,
+        460.2,
+        247.7
+      ],
+      "column": 0,
+      "order": 6,
+      "kind": "body",
+      "text": "Earlier work on layout analysis used the XY­cut recursion, which fails when two columns share a paragraph boundary, exactly the case a journal produces on almost every page.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 173
+    },
+    {
+      "id": "p1-b8",
+      "page": 1,
+      "bbox": [
+        56.0,
+        258.6,
+        166.73,
+        270.32
+      ],
+      "column": 0,
+      "order": 7,
+      "kind": "heading",
+      "text": "1.2 Scope of this work",
+      "font_size": 10.5,
+      "bold": true,
+      "char_count": 22,
+      "level": 2,
+      "extras": {
+        "number": "1.2"
+      }
+    },
+    {
+      "id": "p1-b9",
+      "page": 1,
+      "bbox": [
+        56.0,
+        279.0,
+        471.82,
+        302.0
+      ],
+      "column": 0,
+      "order": 8,
+      "kind": "body",
+      "text": "We restrict ourselves to born­digital journal pages with a text layer, and report image­only pages as unread rather than guessing at their content.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 147
+    },
+    {
+      "id": "p1-b10",
+      "page": 1,
+      "bbox": [
+        56.0,
+        311.54,
+        118.62,
+        324.93
+      ],
+      "column": 0,
+      "order": 9,
+      "kind": "heading",
+      "text": "2. Methods",
+      "font_size": 12.0,
+      "bold": true,
+      "char_count": 10,
+      "level": 1,
+      "extras": {
+        "number": "2"
+      }
+    },
+    {
+      "id": "p1-b11",
+      "page": 1,
+      "bbox": [
+        56.0,
+        334.8,
+        499.35,
+        357.8
+      ],
+      "column": 0,
+      "order": 10,
+      "kind": "body",
+      "text": "Each page is segmented at spanning elements, then read column by column inside each band, and every block keeps its page and bbox.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 130
+    },
+    {
+      "id": "p1-b12",
+      "page": 1,
+      "bbox": [
+        56.0,
+        368.7,
+        125.38,
+        380.42
+      ],
+      "column": 0,
+      "order": 11,
+      "kind": "heading",
+      "text": "2.1 Apparatus",
+      "font_size": 10.5,
+      "bold": true,
+      "char_count": 13,
+      "level": 2,
+      "extras": {
+        "number": "2.1"
+      }
+    },
+    {
+      "id": "p1-b13",
+      "page": 1,
+      "bbox": [
+        56.0,
+        389.1,
+        461.28,
+        412.1
+      ],
+      "column": 0,
+      "order": 12,
+      "kind": "body",
+      "text": "All measurements were made with the tool versions recorded in the run log, so a second run can reproduce the numbers.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 117
+    },
+    {
+      "id": "p1-b14",
+      "page": 1,
+      "bbox": [
+        56.0,
+        436.55,
+        115.29,
+        448.82
+      ],
+      "column": 0,
+      "order": 13,
+      "kind": "heading",
+      "text": "References",
+      "font_size": 11.0,
+      "bold": true,
+      "char_count": 10,
+      "level": 1
+    },
+    {
+      "id": "p1-b15",
+      "page": 1,
+      "bbox": [
+        56.0,
+        456.81,
+        454.41,
+        466.29
+      ],
+      "column": 0,
+      "order": 14,
+      "kind": "body",
+      "text": "[1] A. Author, B. Author, Layout aware extraction of journal articles, Journal of Synthetic Layout Studies 11",
+      "font_size": 8.5,
+      "bold": false,
+      "char_count": 109
+    },
+    {
+      "id": "p1-b16",
+      "page": 1,
+      "bbox": [
+        56.0,
+        467.21,
+        476.66,
+        503.49
+      ],
+      "column": 0,
+      "order": 15,
+      "kind": "body",
+      "text": "(2025) 1­14. [2] C. Author, Reading order recovery with recursive XY­cut, Proceedings of the Layout Workshop (2024) 33­41. [3] D. Author, E. Author, Tables that cross a page break, Journal of Synthetic Layout Studies 12 (2026)",
+      "font_size": 8.5,
+      "bold": false,
+      "char_count": 226
+    },
+    {
+      "id": "p1-b17",
+      "page": 1,
+      "bbox": [
+        56.0,
+        504.41,
+        436.97,
+        527.29
+      ],
+      "column": 0,
+      "order": 16,
+      "kind": "body",
+      "text": "55­70. [4] F. Author, A note on running heads and folios, Technical Report TR­99, Example University, 2023.",
+      "font_size": 8.5,
+      "bold": false,
+      "char_count": 107
+    },
+    {
+      "id": "p1-b18",
+      "page": 1,
+      "bbox": [
+        56.0,
+        755.21,
+        381.09,
+        763.58
+      ],
+      "column": 0,
+      "order": 17,
+      "kind": "footnote",
+      "text": "1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345.",
+      "font_size": 7.5,
+      "bold": false,
+      "char_count": 92
+    }
+  ],
+  "tables": [],
+  "figures": [],
+  "equations": [],
+  "footnotes": [
+    {
+      "id": "p1-b18",
+      "page": 1,
+      "text": "1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345.",
+      "bbox": [
+        56.0,
+        755.21,
+        381.09,
+        763.58
+      ]
+    }
+  ],
+  "caption_issues": [],
+  "provenance": {
+    "method": "pymupdf spans -> spanning-element band split -> column-major order inside each band -> column-aware paragraph merge (XY-cut fallback)",
+    "page_furniture_rule": "line in top/bottom 8.5% margin band whose digit-collapsed shape repeats on >=40% of pages (or is a bare folio)",
+    "table_rule": "pymupdf find_tables; cross-page continuation merged on matching column geometry",
+    "order_unit": "block ids are stable within a run and carry page + bbox"
+  },
+  "uncertainty": [],
+  "qc": {
+    "pages_with_text": 1,
+    "pages_total": 1,
+    "characters": 1486,
+    "blocks": 18,
+    "blocks_by_kind": {
+      "body": 9,
+      "heading": 5,
+      "authors": 2,
+      "title": 1,
+      "footnote": 1
+    },
+    "tables": 0,
+    "figures": 0,
+    "equations": 0,
+    "footnotes": 1,
+    "running_heads_removed": 2,
+    "two_column_pages": 0,
+    "column_switches": 0,
+    "empty_blocks": [],
+    "checks": [
+      {
+        "id": "every-block-has-page-and-bbox",
+        "pass": true
+      },
+      {
+        "id": "no-empty-block",
+        "pass": true
+      },
+      {
+        "id": "reading-order-is-monotonic",
+        "pass": true
+      },
+      {
+        "id": "no-running-head-in-body",
+        "pass": true
+      },
+      {
+        "id": "single-block-columns-only",
+        "pass": true
+      }
+    ]
+  },
+  "plain_text": "===== page 1 =====\n[p1-b1] Journal of Synthetic Layout Studies, Vol. 12 (2026)\n[p1-b2] # Structure Recovery in Single Column Articles\n[p1-b3] A. Author and B. Author\n[p1-b4] 1. Introduction\n[p1-b5] Reading order is not a property of the text stream; it is a property of the page. A reader that ignores the page has to guess, and a guess that is wrong cannot be detected downstream.\n[p1-b6] ## 1.1 Background\n[p1-b7] Earlier work on layout analysis used the XY­cut recursion, which fails when two columns share a paragraph boundary, exactly the case a journal produces on almost every page.\n[p1-b8] ## 1.2 Scope of this work\n[p1-b9] We restrict ourselves to born­digital journal pages with a text layer, and report image­only pages as unread rather than guessing at their content.\n[p1-b10] ## 2. Methods\n[p1-b11] Each page is segmented at spanning elements, then read column by column inside each band, and every block keeps its page and bbox.\n[p1-b12] ## 2.1 Apparatus\n[p1-b13] All measurements were made with the tool versions recorded in the run log, so a second run can reproduce the numbers.\n[p1-b14] ## References\n[p1-b15] [1] A. Author, B. Author, Layout aware extraction of journal articles, Journal of Synthetic Layout Studies 11\n[p1-b16] (2025) 1­14. [2] C. Author, Reading order recovery with recursive XY­cut, Proceedings of the Layout Workshop (2024) 33­41. [3] D. Author, E. Author, Tables that cross a page break, Journal of Synthetic Layout Studies 12 (2026)\n[p1-b17] 55­70. [4] F. Author, A note on running heads and folios, Technical Report TR­99, Example University, 2023.\n[p1-b18] [^] 1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345."
+}

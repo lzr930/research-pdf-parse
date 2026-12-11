@@ -1,0 +1,18 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "note": "block id -> page for citation",
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "kind": "body",
+      "preview": "Journal of Synthetic Layout Studies, Vol. 12 (2026)"
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "kind": "caption",
+      "preview": "Table 1. Rate and selectivity after each pretreatment. Values are averages of three runs; merged header cells group the two pretreatment conditions."
+    }
+  ]
+}

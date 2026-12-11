@@ -1,0 +1,277 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "generator": {
+    "name": "research-pdf-parse",
+    "version": "1.2.0",
+    "run_at": "2026-12-11T05:24:30+00:00"
+  },
+  "case_id": "table_merged",
+  "input": {
+    "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\table_merged.pdf",
+    "sha256": "932e8ea0cd576553b8954865b08eb24e35e614963d5adc873860e00280ea5a6b",
+    "bytes": 1085693,
+    "backend": {
+      "python": "3.13.14",
+      "pymupdf": "2.2",
+      "pdfplumber": true,
+      "pypdf": false,
+      "pillow": true,
+      "numpy": true,
+      "ocr": {
+        "pytesseract": false,
+        "rapidocr_onnxruntime": false,
+        "easyocr": false
+      },
+      "tables": "pymupdf.find_tables"
+    }
+  },
+  "status": "success",
+  "status_reason": "all pages parsed; remaining notes are informational",
+  "document": {
+    "page_count": 1,
+    "language_guess": "latin",
+    "body_font_size": 8.5,
+    "columns_per_page": [
+      1
+    ],
+    "page_sizes": [
+      [
+        595.0,
+        842.0
+      ]
+    ],
+    "origins": [
+      {
+        "page": 1,
+        "origin": "text"
+      }
+    ],
+    "metadata": {
+      "page_count": 1,
+      "encrypted": false,
+      "pdf_version": null,
+      "producer": "",
+      "creator": ""
+    }
+  },
+  "structure": {
+    "title": null,
+    "title_block": null,
+    "authors": [],
+    "affiliations": [],
+    "abstract": null,
+    "keywords": [],
+    "sections": [],
+    "section_tree": [],
+    "references": {
+      "count": 0,
+      "found": false,
+      "entries": []
+    }
+  },
+  "running_heads_removed": [
+    {
+      "page": 1,
+      "text": "3",
+      "bbox": [
+        285.5,
+        804.76,
+        289.95,
+        813.69
+      ],
+      "role": "footer",
+      "rule": "page-number"
+    },
+    {
+      "shape": "#",
+      "sample": "3",
+      "occurrences": 1,
+      "pages": [
+        1
+      ],
+      "why": "page-number"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "bbox": [
+        56.0,
+        33.21,
+        224.71,
+        41.58
+      ],
+      "column": 0,
+      "order": 0,
+      "kind": "body",
+      "text": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "font_size": 7.5,
+      "bold": false,
+      "char_count": 51
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "bbox": [
+        56.0,
+        88.31,
+        467.71,
+        108.79
+      ],
+      "column": 0,
+      "order": 1,
+      "kind": "caption",
+      "text": "Table 1. Rate and selectivity after each pretreatment. Values are averages of three runs; merged header cells group the two pretreatment conditions.",
+      "font_size": 8.5,
+      "bold": false,
+      "char_count": 148,
+      "extras": {
+        "label": "Table 1",
+        "number": "1",
+        "attached_to": "p1-t1"
+      }
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "bbox": [
+        56.0,
+        140.0,
+        476.0,
+        260.0
+      ],
+      "n_rows": 6,
+      "n_cols": 5,
+      "rows": [
+        [
+          "Sample",
+          "Pretreatment",
+          "",
+          "Rate",
+          "Selectivity"
+        ],
+        [
+          "",
+          "T (K)",
+          "Gas",
+          "mol g­1 s­1",
+          "%"
+        ],
+        [
+          "S1",
+          "573",
+          "O2",
+          "1.4e­4",
+          "92"
+        ],
+        [
+          "S2",
+          "573",
+          "O2",
+          "1.3e­4",
+          "91"
+        ],
+        [
+          "S3",
+          "673",
+          "O2",
+          "2.1e­4",
+          "88"
+        ],
+        [
+          "S4",
+          "673",
+          "H2",
+          "0.7e­4",
+          "95"
+        ]
+      ],
+      "header_rows": 2,
+      "merged_cells": 0,
+      "source": "pymupdf.find_tables",
+      "page_end": 1,
+      "parts": [
+        {
+          "page": 1,
+          "bbox": [
+            56.0,
+            140.0,
+            476.0,
+            260.0
+          ]
+        }
+      ],
+      "id": "p1-t1",
+      "captions": [
+        {
+          "block": "p1-b2",
+          "page": 1,
+          "text": "Table 1. Rate and selectivity after each pretreatment. Values are averages of three runs; merged header cells group the two pretreatment conditions.",
+          "number": "1",
+          "placement": "above"
+        }
+      ]
+    }
+  ],
+  "figures": [],
+  "equations": [],
+  "footnotes": [],
+  "caption_issues": [],
+  "provenance": {
+    "method": "pymupdf spans -> spanning-element band split -> column-major order inside each band -> column-aware paragraph merge (XY-cut fallback)",
+    "page_furniture_rule": "line in top/bottom 8.5% margin band whose digit-collapsed shape repeats on >=40% of pages (or is a bare folio)",
+    "table_rule": "pymupdf find_tables; cross-page continuation merged on matching column geometry",
+    "order_unit": "block ids are stable within a run and carry page + bbox"
+  },
+  "uncertainty": [
+    {
+      "page": 1,
+      "code": "lines-moved-to-table",
+      "detail": "28 lines inside table regions are reported under tables[], not in the body flow",
+      "severity": "info"
+    }
+  ],
+  "qc": {
+    "pages_with_text": 1,
+    "pages_total": 1,
+    "characters": 199,
+    "blocks": 2,
+    "blocks_by_kind": {
+      "body": 1,
+      "caption": 1
+    },
+    "tables": 1,
+    "figures": 0,
+    "equations": 0,
+    "footnotes": 0,
+    "running_heads_removed": 2,
+    "two_column_pages": 0,
+    "column_switches": 0,
+    "empty_blocks": [],
+    "checks": [
+      {
+        "id": "every-block-has-page-and-bbox",
+        "pass": true
+      },
+      {
+        "id": "no-empty-block",
+        "pass": true
+      },
+      {
+        "id": "reading-order-is-monotonic",
+        "pass": true
+      },
+      {
+        "id": "no-running-head-in-body",
+        "pass": true
+      },
+      {
+        "id": "single-block-columns-only",
+        "pass": true
+      }
+    ]
+  },
+  "plain_text": "===== page 1 =====\n[p1-b1] Journal of Synthetic Layout Studies, Vol. 12 (2026)\n[p1-b2] > Table 1. Rate and selectivity after each pretreatment. Values are averages of three runs; merged header cells group the two pretreatment conditions."
+}

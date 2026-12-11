@@ -1,0 +1,114 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "note": "block id -> page for citation",
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "kind": "body",
+      "preview": "Journal of Synthetic Layout Studies, Vol. 12 (2026)"
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "kind": "title",
+      "preview": "Structure Recovery in Single Column Articles"
+    },
+    {
+      "id": "p1-b3",
+      "page": 1,
+      "kind": "authors",
+      "preview": "A. Author and B. Author"
+    },
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "kind": "authors",
+      "preview": "1. Introduction"
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "kind": "body",
+      "preview": "Reading order is not a property of the text stream; it is a property of the page. A reader that ignores the page has to guess, and a guess that is wrong cannot "
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "kind": "heading",
+      "preview": "1.1 Background"
+    },
+    {
+      "id": "p1-b7",
+      "page": 1,
+      "kind": "body",
+      "preview": "Earlier work on layout analysis used the XY­cut recursion, which fails when two columns share a paragraph boundary, exactly the case a journal produces on almos"
+    },
+    {
+      "id": "p1-b8",
+      "page": 1,
+      "kind": "heading",
+      "preview": "1.2 Scope of this work"
+    },
+    {
+      "id": "p1-b9",
+      "page": 1,
+      "kind": "body",
+      "preview": "We restrict ourselves to born­digital journal pages with a text layer, and report image­only pages as unread rather than guessing at their content."
+    },
+    {
+      "id": "p1-b10",
+      "page": 1,
+      "kind": "heading",
+      "preview": "2. Methods"
+    },
+    {
+      "id": "p1-b11",
+      "page": 1,
+      "kind": "body",
+      "preview": "Each page is segmented at spanning elements, then read column by column inside each band, and every block keeps its page and bbox."
+    },
+    {
+      "id": "p1-b12",
+      "page": 1,
+      "kind": "heading",
+      "preview": "2.1 Apparatus"
+    },
+    {
+      "id": "p1-b13",
+      "page": 1,
+      "kind": "body",
+      "preview": "All measurements were made with the tool versions recorded in the run log, so a second run can reproduce the numbers."
+    },
+    {
+      "id": "p1-b14",
+      "page": 1,
+      "kind": "heading",
+      "preview": "References"
+    },
+    {
+      "id": "p1-b15",
+      "page": 1,
+      "kind": "body",
+      "preview": "[1] A. Author, B. Author, Layout aware extraction of journal articles, Journal of Synthetic Layout Studies 11"
+    },
+    {
+      "id": "p1-b16",
+      "page": 1,
+      "kind": "body",
+      "preview": "(2025) 1­14. [2] C. Author, Reading order recovery with recursive XY­cut, Proceedings of the Layout Workshop (2024) 33­41. [3] D. Author, E. Author, Tables that"
+    },
+    {
+      "id": "p1-b17",
+      "page": 1,
+      "kind": "body",
+      "preview": "55­70. [4] F. Author, A note on running heads and folios, Technical Report TR­99, Example University, 2023."
+    },
+    {
+      "id": "p1-b18",
+      "page": 1,
+      "kind": "footnote",
+      "preview": "1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345."
+    }
+  ]
+}

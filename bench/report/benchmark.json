@@ -1,0 +1,204 @@
+{
+  "cases": [
+    {
+      "case": "two-column-interleaved",
+      "file": "two_column.pdf",
+      "skill_status": "success",
+      "skill_chars": 2417,
+      "baseline_raw": {
+        "markers_found": 10,
+        "sequence": "01030402050607091008",
+        "order_inversions": 4,
+        "adjacency_errors": 5,
+        "exact_order": false
+      },
+      "baseline_sorted": {
+        "markers_found": 10,
+        "sequence": "01030402050607091008",
+        "order_inversions": 4,
+        "adjacency_errors": 5,
+        "exact_order": false
+      },
+      "skill": {
+        "markers_found": 10,
+        "sequence": "01020304050607080910",
+        "order_inversions": 0,
+        "adjacency_errors": 0,
+        "exact_order": true
+      },
+      "header_leak": {
+        "baseline_raw": true,
+        "baseline_sorted": true,
+        "skill": false
+      },
+      "title_ok": true,
+      "sections_found": [
+        "Abstract",
+        "2. Experimental Methods",
+        "3. Results and Discussion",
+        "Acknowledgements"
+      ],
+      "sections_expected": [
+        "Abstract",
+        "2. Experimental Methods",
+        "3. Results and Discussion",
+        "Acknowledgements"
+      ]
+    },
+    {
+      "case": "table-merged-header",
+      "file": "table_merged.pdf",
+      "skill_status": "success",
+      "skill_chars": 199,
+      "table": {
+        "skill_cell_accuracy": 1.0,
+        "cells_hit": 30,
+        "cells_total": 30,
+        "skill_header_rows": 2,
+        "baseline_cells_present_verbatim": 22,
+        "baseline_note": "raw text has the strings but no row/column structure at all",
+        "skill_structured": true
+      }
+    },
+    {
+      "case": "equations-greek",
+      "file": "equations.pdf",
+      "skill_status": "success",
+      "skill_chars": 447,
+      "equations": {
+        "expected": 3,
+        "recovered_with_label": 3,
+        "baseline_with_label": 0,
+        "baseline_formula_text_visible": 3
+      }
+    },
+    {
+      "case": "single-column-structure",
+      "file": "sections_refs.pdf",
+      "skill_status": "success",
+      "skill_chars": 1486,
+      "structure": {
+        "sections_expected": 6,
+        "sections_found": 5,
+        "titles_match": false,
+        "levels_match": false,
+        "level_pairs": {
+          "expected": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "found": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        "references_expected": 4,
+        "references_found": 4,
+        "footnotes_expected": 1,
+        "footnotes_found": 1,
+        "baseline_sections": 0,
+        "baseline_note": "raw text has no section objects, no reference split, no footnote objects"
+      }
+    },
+    {
+      "case": "image-only-page",
+      "file": "scanned.pdf",
+      "skill_status": "failed",
+      "skill_chars": 0,
+      "scanned": {
+        "skill_chars": 0,
+        "skill_status": "failed",
+        "uncertainty_reported": [
+          "no-text-layer"
+        ],
+        "baseline_chars": 0,
+        "correct_behaviour": true
+      }
+    }
+  ],
+  "summary": {
+    "order_inversions": {
+      "baseline_raw": 4,
+      "baseline_sorted": 4,
+      "skill": 0
+    },
+    "adjacency_errors": {
+      "baseline_raw": 5,
+      "baseline_sorted": 5,
+      "skill": 0
+    },
+    "exact_order_cases": {
+      "baseline_raw": 0,
+      "baseline_sorted": 0,
+      "skill": 1
+    },
+    "order_cases": 1,
+    "header_leak": {
+      "baseline_raw": 1,
+      "baseline_sorted": 1,
+      "skill": 0
+    },
+    "table_cell_accuracy": {
+      "table-merged-header": 1.0
+    },
+    "table_structured_output": {
+      "table-merged-header": true
+    },
+    "equations": {
+      "equations-greek": {
+        "skill": "3/3",
+        "baseline": "0/3",
+        "baseline_text_visible": "3/3"
+      }
+    },
+    "structure_cases": {
+      "single-column-structure": {
+        "sections_expected": 6,
+        "sections_found": 5,
+        "titles_match": false,
+        "levels_match": false,
+        "level_pairs": {
+          "expected": [
+            1,
+            2,
+            2,
+            1,
+            2,
+            1
+          ],
+          "found": [
+            2,
+            2,
+            1,
+            2,
+            1
+          ]
+        },
+        "references_expected": 4,
+        "references_found": 4,
+        "footnotes_expected": 1,
+        "footnotes_found": 1,
+        "baseline_sections": 0,
+        "baseline_note": "raw text has no section objects, no reference split, no footnote objects"
+      }
+    },
+    "scanned_honest": {
+      "image-only-page": {
+        "skill_chars": 0,
+        "skill_status": "failed",
+        "uncertainty_reported": [
+          "no-text-layer"
+        ],
+        "baseline_chars": 0,
+        "correct_behaviour": true
+      }
+    }
+  }
+}

@@ -1,0 +1,748 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "generator": {
+    "name": "research-pdf-parse",
+    "version": "1.2.0",
+    "run_at": "2026-12-11T05:24:28+00:00"
+  },
+  "case_id": "two_column",
+  "input": {
+    "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\two_column.pdf",
+    "sha256": "e6d5c5bc6672fbcc6fe6524a1b710988477cd27bde4d89d4b4af4cb128c921c4",
+    "bytes": 2116290,
+    "backend": {
+      "python": "3.13.14",
+      "pymupdf": "2.2",
+      "pdfplumber": true,
+      "pypdf": false,
+      "pillow": true,
+      "numpy": true,
+      "ocr": {
+        "pytesseract": false,
+        "rapidocr_onnxruntime": false,
+        "easyocr": false
+      },
+      "tables": "pymupdf.find_tables"
+    }
+  },
+  "status": "success",
+  "status_reason": "all pages parsed; remaining notes are informational",
+  "document": {
+    "page_count": 2,
+    "language_guess": "latin",
+    "body_font_size": 9.5,
+    "columns_per_page": [
+      1,
+      2
+    ],
+    "page_sizes": [
+      [
+        595.0,
+        842.0
+      ],
+      [
+        595.0,
+        842.0
+      ]
+    ],
+    "origins": [
+      {
+        "page": 1,
+        "origin": "text"
+      },
+      {
+        "page": 2,
+        "origin": "text"
+      }
+    ],
+    "metadata": {
+      "page_count": 2,
+      "encrypted": false,
+      "pdf_version": null,
+      "producer": "make_cases.py",
+      "creator": ""
+    }
+  },
+  "structure": {
+    "title": "Column­interleaving in Layout Extraction: A Controlled Study",
+    "title_block": "p1-b1",
+    "authors": [],
+    "affiliations": [
+      {
+        "text": "Department of Synthetic Chemistry, Example University, 1000 Example City, Country",
+        "block": "p1-b3",
+        "page": 1
+      }
+    ],
+    "abstract": {
+      "text": "Abstract Two­column journal pages are the most common layout in the physical sciences and the most common source of extraction error. When the content stream does not follow the visual order, a naive reader returns the two columns interleaved, producing sentences that were never written. We quantify that failure on a controlled page and show that a geometry first reader removes it entirely.",
+      "block": "p1-b4",
+      "page": 1,
+      "spans_blocks": 2
+    },
+    "keywords": [
+      "layout analysis",
+      "reading order",
+      "two column",
+      "evaluation"
+    ],
+    "sections": [
+      {
+        "title": "Abstract",
+        "level": 1,
+        "block": "p1-b4",
+        "page": 1,
+        "bbox": [
+          56.0,
+          176.95,
+          96.55,
+          188.11
+        ],
+        "char_count": 1174,
+        "depth": 0
+      },
+      {
+        "title": "2. Experimental Methods",
+        "level": 1,
+        "block": "p1-b11",
+        "page": 1,
+        "bbox": [
+          56.0,
+          456.65,
+          185.47,
+          468.92
+        ],
+        "char_count": 322,
+        "depth": 0
+      },
+      {
+        "title": "3. Results and Discussion",
+        "level": 1,
+        "block": "p2-b15",
+        "page": 2,
+        "bbox": [
+          56.0,
+          80.04,
+          192.18,
+          92.32
+        ],
+        "char_count": 347,
+        "depth": 0
+      },
+      {
+        "title": "Acknowledgements",
+        "level": 1,
+        "block": "p2-b18",
+        "page": 2,
+        "bbox": [
+          56.0,
+          260.15,
+          149.84,
+          271.31
+        ],
+        "char_count": 327,
+        "depth": 0
+      }
+    ],
+    "section_tree": [
+      {
+        "title": "Abstract",
+        "level": 1,
+        "block": "p1-b4",
+        "page": 1,
+        "bbox": [
+          56.0,
+          176.95,
+          96.55,
+          188.11
+        ],
+        "char_count": 1174,
+        "children": [],
+        "blocks": [
+          "p1-b5",
+          "p1-b6",
+          "p1-b7",
+          "p1-b8",
+          "p1-b9",
+          "p1-b10"
+        ]
+      },
+      {
+        "title": "2. Experimental Methods",
+        "level": 1,
+        "block": "p1-b11",
+        "page": 1,
+        "bbox": [
+          56.0,
+          456.65,
+          185.47,
+          468.92
+        ],
+        "char_count": 322,
+        "children": [],
+        "blocks": [
+          "p1-b12",
+          "p1-b13",
+          "p1-b14"
+        ]
+      },
+      {
+        "title": "3. Results and Discussion",
+        "level": 1,
+        "block": "p2-b15",
+        "page": 2,
+        "bbox": [
+          56.0,
+          80.04,
+          192.18,
+          92.32
+        ],
+        "char_count": 347,
+        "children": [],
+        "blocks": [
+          "p2-b16",
+          "p2-b17"
+        ]
+      },
+      {
+        "title": "Acknowledgements",
+        "level": 1,
+        "block": "p2-b18",
+        "page": 2,
+        "bbox": [
+          56.0,
+          260.15,
+          149.84,
+          271.31
+        ],
+        "char_count": 327,
+        "children": [],
+        "blocks": [
+          "p2-b19",
+          "p2-b20",
+          "p2-b21"
+        ]
+      }
+    ],
+    "references": {
+      "count": 0,
+      "found": false,
+      "entries": []
+    }
+  },
+  "running_heads_removed": [
+    {
+      "page": 1,
+      "text": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "bbox": [
+        56.0,
+        33.21,
+        224.71,
+        41.58
+      ],
+      "role": "header",
+      "rule": "repeated-margin"
+    },
+    {
+      "page": 1,
+      "text": "1",
+      "bbox": [
+        295.5,
+        804.76,
+        299.95,
+        813.69
+      ],
+      "role": "footer",
+      "rule": "repeated-margin"
+    },
+    {
+      "page": 2,
+      "text": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "bbox": [
+        56.0,
+        33.21,
+        224.71,
+        41.58
+      ],
+      "role": "header",
+      "rule": "repeated-margin"
+    },
+    {
+      "page": 2,
+      "text": "2",
+      "bbox": [
+        295.5,
+        804.76,
+        299.95,
+        813.69
+      ],
+      "role": "footer",
+      "rule": "repeated-margin"
+    },
+    {
+      "shape": "aaaaaaa aa aaaaaaaaa aaaaaa aaaaaaa, aaa. ## (####)",
+      "sample": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "occurrences": 2,
+      "pages": [
+        1,
+        2
+      ],
+      "why": "repeated-margin"
+    },
+    {
+      "shape": "#",
+      "sample": "1",
+      "occurrences": 2,
+      "pages": [
+        1,
+        2
+      ],
+      "why": "repeated-margin"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "bbox": [
+        56.0,
+        80.61,
+        500.38,
+        120.59
+      ],
+      "column": 0,
+      "order": 0,
+      "kind": "title",
+      "text": "Column­interleaving in Layout Extraction: A Controlled Study",
+      "font_size": 17.0,
+      "bold": true,
+      "char_count": 60
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "bbox": [
+        56.0,
+        131.85,
+        193.92,
+        141.9
+      ],
+      "column": 0,
+      "order": 1,
+      "kind": "body",
+      "text": "A. Author, B. Author and C. Author",
+      "font_size": 9.0,
+      "bold": false,
+      "char_count": 34
+    },
+    {
+      "id": "p1-b3",
+      "page": 1,
+      "bbox": [
+        56.0,
+        148.31,
+        375.59,
+        157.79
+      ],
+      "column": 0,
+      "order": 2,
+      "kind": "authors",
+      "text": "Department of Synthetic Chemistry, Example University, 1000 Example City, Country",
+      "font_size": 8.5,
+      "bold": false,
+      "char_count": 81
+    },
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "bbox": [
+        56.0,
+        176.95,
+        96.55,
+        188.11
+      ],
+      "column": 0,
+      "order": 3,
+      "kind": "heading",
+      "text": "Abstract",
+      "font_size": 10.0,
+      "bold": true,
+      "char_count": 8,
+      "level": 1
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "bbox": [
+        56.0,
+        194.85,
+        505.45,
+        240.3
+      ],
+      "column": 0,
+      "order": 4,
+      "kind": "abstract",
+      "text": "Two­column journal pages are the most common layout in the physical sciences and the most common source of extraction error. When the content stream does not follow the visual order, a naive reader returns the two columns interleaved, producing sentences that were never written. We quantify that failure on a controlled page and show that a geometry first reader removes it entirely.",
+      "font_size": 9.0,
+      "bold": false,
+      "char_count": 384
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "bbox": [
+        56.0,
+        246.51,
+        300.11,
+        255.99
+      ],
+      "column": 0,
+      "order": 5,
+      "kind": "keywords",
+      "text": "Keywords: layout analysis; reading order; two column; evaluation",
+      "font_size": 8.5,
+      "bold": false,
+      "char_count": 64
+    },
+    {
+      "id": "p1-b7",
+      "page": 1,
+      "bbox": [
+        56.0,
+        288.0,
+        265.51,
+        348.2
+      ],
+      "column": 0,
+      "order": 6,
+      "kind": "body",
+      "text": "S01 Surface reconstruction of the catalyst was measured after each cycle by X­ray photoelectron spectroscopy. The binding energy of the metal centre shifted by 0.4 eV, which we attribute to oxygen loss.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 202
+    },
+    {
+      "id": "p1-b8",
+      "page": 1,
+      "bbox": [
+        56.0,
+        356.0,
+        243.19,
+        416.2
+      ],
+      "column": 0,
+      "order": 7,
+      "kind": "body",
+      "text": "S02 The shift is reproducible across three independent batches, and the standard deviation of the fitted peak position stays below 0.05 eV, so the effect is well above instrumental drift.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 187
+    },
+    {
+      "id": "p1-b9",
+      "page": 1,
+      "bbox": [
+        309.5,
+        288.0,
+        504.75,
+        335.8
+      ],
+      "column": 1,
+      "order": 8,
+      "kind": "body",
+      "text": "S03 Reaction rates were extracted from the differential reactor at conversion below five percent so that the plug flow assumption holds over the whole bed length.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 162
+    },
+    {
+      "id": "p1-b10",
+      "page": 1,
+      "bbox": [
+        309.5,
+        343.6,
+        501.08,
+        403.8
+      ],
+      "column": 1,
+      "order": 9,
+      "kind": "body",
+      "text": "S04 Selectivity toward the desired product exceeds ninety percent for every sample, and no sintering is visible in the electron micrographs taken after twenty hours on stream.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 175
+    },
+    {
+      "id": "p1-b11",
+      "page": 1,
+      "bbox": [
+        56.0,
+        456.65,
+        185.47,
+        468.92
+      ],
+      "column": 0,
+      "order": 10,
+      "kind": "heading",
+      "text": "2. Experimental Methods",
+      "font_size": 11.0,
+      "bold": true,
+      "char_count": 23,
+      "level": 1,
+      "extras": {
+        "number": "2"
+      }
+    },
+    {
+      "id": "p1-b12",
+      "page": 1,
+      "bbox": [
+        56.0,
+        484.0,
+        267.61,
+        519.4
+      ],
+      "column": 0,
+      "order": 11,
+      "kind": "body",
+      "text": "S05 A control sample kept under inert atmosphere shows no shift at all, which rules out beam damage as the origin of the observation.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 133
+    },
+    {
+      "id": "p1-b13",
+      "page": 1,
+      "bbox": [
+        309.5,
+        484.0,
+        517.97,
+        519.4
+      ],
+      "column": 1,
+      "order": 12,
+      "kind": "body",
+      "text": "S06 Turnover frequencies normalised per surface metal atom cluster within a factor of 1.3, so the active site count is comparable.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 130
+    },
+    {
+      "id": "p1-b14",
+      "page": 1,
+      "bbox": [
+        56.0,
+        552.56,
+        256.56,
+        561.49
+      ],
+      "column": 0,
+      "order": 13,
+      "kind": "caption",
+      "text": "Fig. 1. Artist's impression of the reactor used throughout.",
+      "font_size": 8.0,
+      "bold": false,
+      "char_count": 59,
+      "extras": {
+        "label": "Fig. 1",
+        "number": "1"
+      }
+    },
+    {
+      "id": "p2-b15",
+      "page": 2,
+      "bbox": [
+        56.0,
+        80.04,
+        192.18,
+        92.32
+      ],
+      "column": 0,
+      "order": 0,
+      "kind": "heading",
+      "text": "3. Results and Discussion",
+      "font_size": 11.0,
+      "bold": true,
+      "char_count": 25,
+      "level": 1,
+      "extras": {
+        "number": "3"
+      }
+    },
+    {
+      "id": "p2-b16",
+      "page": 2,
+      "bbox": [
+        56.0,
+        109.4,
+        257.59,
+        157.2
+      ],
+      "column": 0,
+      "order": 1,
+      "kind": "body",
+      "text": "S07 Kinetic orders were obtained by varying the partial pressure of each reactant while holding the others fixed, and fitting the logarithm of the rate against the logarithm of the pressure.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 190
+    },
+    {
+      "id": "p2-b17",
+      "page": 2,
+      "bbox": [
+        56.0,
+        165.0,
+        253.23,
+        212.8
+      ],
+      "column": 0,
+      "order": 2,
+      "kind": "body",
+      "text": "S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 157
+    },
+    {
+      "id": "p2-b18",
+      "page": 2,
+      "bbox": [
+        56.0,
+        260.15,
+        149.84,
+        271.31
+      ],
+      "column": 0,
+      "order": 3,
+      "kind": "heading",
+      "text": "Acknowledgements",
+      "font_size": 10.0,
+      "bold": true,
+      "char_count": 16,
+      "level": 1
+    },
+    {
+      "id": "p2-b19",
+      "page": 2,
+      "bbox": [
+        56.0,
+        277.06,
+        295.42,
+        287.1
+      ],
+      "column": 0,
+      "order": 4,
+      "kind": "body",
+      "text": "The authors thank the synthetic layout facility for beam time.",
+      "font_size": 9.0,
+      "bold": false,
+      "char_count": 62
+    },
+    {
+      "id": "p2-b20",
+      "page": 2,
+      "bbox": [
+        309.5,
+        109.4,
+        505.83,
+        144.8
+      ],
+      "column": 1,
+      "order": 5,
+      "kind": "body",
+      "text": "S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 137
+    },
+    {
+      "id": "p2-b21",
+      "page": 2,
+      "bbox": [
+        309.5,
+        152.6,
+        511.99,
+        200.4
+      ],
+      "column": 1,
+      "order": 6,
+      "kind": "body",
+      "text": "S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 128
+    }
+  ],
+  "tables": [],
+  "figures": [],
+  "equations": [],
+  "footnotes": [],
+  "caption_issues": [
+    {
+      "block": "p1-b14",
+      "page": 1,
+      "issue": "caption-without-figure",
+      "text": "Fig. 1. Artist's impression of the reactor used throughout."
+    }
+  ],
+  "provenance": {
+    "method": "pymupdf spans -> spanning-element band split -> column-major order inside each band -> column-aware paragraph merge (XY-cut fallback)",
+    "page_furniture_rule": "line in top/bottom 8.5% margin band whose digit-collapsed shape repeats on >=40% of pages (or is a bare folio)",
+    "table_rule": "pymupdf find_tables; cross-page continuation merged on matching column geometry",
+    "order_unit": "block ids are stable within a run and carry page + bbox"
+  },
+  "uncertainty": [
+    {
+      "page": 1,
+      "code": "caption-without-figure",
+      "detail": "Fig. 1. Artist's impression of the reactor used throughout.",
+      "severity": "low"
+    }
+  ],
+  "qc": {
+    "pages_with_text": 2,
+    "pages_total": 2,
+    "characters": 2417,
+    "blocks": 21,
+    "blocks_by_kind": {
+      "body": 12,
+      "heading": 4,
+      "title": 1,
+      "authors": 1,
+      "abstract": 1,
+      "keywords": 1,
+      "caption": 1
+    },
+    "tables": 0,
+    "figures": 0,
+    "equations": 0,
+    "footnotes": 0,
+    "running_heads_removed": 6,
+    "two_column_pages": 1,
+    "column_switches": 5,
+    "empty_blocks": [],
+    "checks": [
+      {
+        "id": "every-block-has-page-and-bbox",
+        "pass": true
+      },
+      {
+        "id": "no-empty-block",
+        "pass": true
+      },
+      {
+        "id": "reading-order-is-monotonic",
+        "pass": true
+      },
+      {
+        "id": "no-running-head-in-body",
+        "pass": true
+      },
+      {
+        "id": "single-block-columns-only",
+        "pass": true
+      }
+    ]
+  },
+  "plain_text": "===== page 1 =====\n[p1-b1] # Column­interleaving in Layout Extraction: A Controlled Study\n[p1-b2] A. Author, B. Author and C. Author\n[p1-b3] Department of Synthetic Chemistry, Example University, 1000 Example City, Country\n[p1-b4] ## Abstract\n[p1-b5] Two­column journal pages are the most common layout in the physical sciences and the most common source of extraction error. When the content stream does not follow the visual order, a naive reader returns the two columns interleaved, producing sentences that were never written. We quantify that failure on a controlled page and show that a geometry first reader removes it entirely.\n[p1-b6] Keywords: layout analysis; reading order; two column; evaluation\n[p1-b7] S01 Surface reconstruction of the catalyst was measured after each cycle by X­ray photoelectron spectroscopy. The binding energy of the metal centre shifted by 0.4 eV, which we attribute to oxygen loss.\n[p1-b8] S02 The shift is reproducible across three independent batches, and the standard deviation of the fitted peak position stays below 0.05 eV, so the effect is well above instrumental drift.\n[p1-b9] S03 Reaction rates were extracted from the differential reactor at conversion below five percent so that the plug flow assumption holds over the whole bed length.\n[p1-b10] S04 Selectivity toward the desired product exceeds ninety percent for every sample, and no sintering is visible in the electron micrographs taken after twenty hours on stream.\n[p1-b11] ## 2. Experimental Methods\n[p1-b12] S05 A control sample kept under inert atmosphere shows no shift at all, which rules out beam damage as the origin of the observation.\n[p1-b13] S06 Turnover frequencies normalised per surface metal atom cluster within a factor of 1.3, so the active site count is comparable.\n[p1-b14] > Fig. 1. Artist's impression of the reactor used throughout.\n\n\n===== page 2 =====\n[p2-b15] ## 3. Results and Discussion\n[p2-b16] S07 Kinetic orders were obtained by varying the partial pressure of each reactant while holding the others fixed, and fitting the logarithm of the rate against the logarithm of the pressure.\n[p2-b17] S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures.\n[p2-b18] ## Acknowledgements\n[p2-b19] The authors thank the synthetic layout facility for beam time.\n[p2-b20] S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.\n[p2-b21] S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study."
+}

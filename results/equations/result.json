@@ -1,0 +1,363 @@
+{
+  "contract": "research-pdf-parse/result@1",
+  "generator": {
+    "name": "research-pdf-parse",
+    "version": "1.2.0",
+    "run_at": "2026-12-11T05:24:32+00:00"
+  },
+  "case_id": "equations",
+  "input": {
+    "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\equations.pdf",
+    "sha256": "2d5da1427e30e089831bd198db23d5e374e684d092cb01fadb236f08107d437f",
+    "bytes": 2104917,
+    "backend": {
+      "python": "3.13.14",
+      "pymupdf": "2.2",
+      "pdfplumber": true,
+      "pypdf": false,
+      "pillow": true,
+      "numpy": true,
+      "ocr": {
+        "pytesseract": false,
+        "rapidocr_onnxruntime": false,
+        "easyocr": false
+      },
+      "tables": "pymupdf.find_tables"
+    }
+  },
+  "status": "success",
+  "status_reason": "all pages parsed; remaining notes are informational",
+  "document": {
+    "page_count": 1,
+    "language_guess": "latin",
+    "body_font_size": 9.5,
+    "columns_per_page": [
+      1
+    ],
+    "page_sizes": [
+      [
+        595.0,
+        842.0
+      ]
+    ],
+    "origins": [
+      {
+        "page": 1,
+        "origin": "text"
+      }
+    ],
+    "metadata": {
+      "page_count": 1,
+      "encrypted": false,
+      "pdf_version": null,
+      "producer": "",
+      "creator": ""
+    }
+  },
+  "structure": {
+    "title": null,
+    "title_block": null,
+    "authors": [],
+    "affiliations": [],
+    "abstract": null,
+    "keywords": [],
+    "sections": [
+      {
+        "title": "4. Kinetic Model",
+        "level": 1,
+        "block": "p1-b2",
+        "page": 1,
+        "bbox": [
+          56.0,
+          86.04,
+          139.64,
+          98.32
+        ],
+        "char_count": 380,
+        "depth": 0
+      }
+    ],
+    "section_tree": [
+      {
+        "title": "4. Kinetic Model",
+        "level": 1,
+        "block": "p1-b2",
+        "page": 1,
+        "bbox": [
+          56.0,
+          86.04,
+          139.64,
+          98.32
+        ],
+        "char_count": 380,
+        "children": [],
+        "blocks": [
+          "p1-b3",
+          "p1-b4",
+          "p1-b5",
+          "p1-b6",
+          "p1-b7"
+        ]
+      }
+    ],
+    "references": {
+      "count": 0,
+      "found": false,
+      "entries": []
+    }
+  },
+  "running_heads_removed": [
+    {
+      "page": 1,
+      "text": "4",
+      "bbox": [
+        285.5,
+        804.76,
+        289.95,
+        813.69
+      ],
+      "role": "footer",
+      "rule": "page-number"
+    },
+    {
+      "shape": "#",
+      "sample": "4",
+      "occurrences": 1,
+      "pages": [
+        1
+      ],
+      "why": "page-number"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p1-b1",
+      "page": 1,
+      "bbox": [
+        56.0,
+        33.21,
+        224.71,
+        41.58
+      ],
+      "column": 0,
+      "order": 0,
+      "kind": "body",
+      "text": "Journal of Synthetic Layout Studies, Vol. 12 (2026)",
+      "font_size": 7.5,
+      "bold": false,
+      "char_count": 51
+    },
+    {
+      "id": "p1-b2",
+      "page": 1,
+      "bbox": [
+        56.0,
+        86.04,
+        139.64,
+        98.32
+      ],
+      "column": 0,
+      "order": 1,
+      "kind": "heading",
+      "text": "4. Kinetic Model",
+      "font_size": 11.0,
+      "bold": true,
+      "char_count": 16,
+      "level": 1,
+      "extras": {
+        "number": "4"
+      }
+    },
+    {
+      "id": "p1-b3",
+      "page": 1,
+      "bbox": [
+        56.0,
+        109.4,
+        452.25,
+        132.4
+      ],
+      "column": 0,
+      "order": 2,
+      "kind": "body",
+      "text": "The rate law follows from the equilibrium assumption. Writing the mass balance for the surface intermediate gives the expressions below, where the symbols keep their usual meaning.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 180
+    },
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "bbox": [
+        272.75,
+        148.84,
+        524.0,
+        161.12
+      ],
+      "column": 0,
+      "order": 3,
+      "kind": "equation",
+      "text": "E = m c^2 (1)",
+      "font_size": 11.0,
+      "bold": false,
+      "char_count": 13,
+      "extras": {
+        "number": "1",
+        "raw": "E = m c^2 (1)"
+      }
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "bbox": [
+        253.5,
+        182.84,
+        524.0,
+        195.12
+      ],
+      "column": 0,
+      "order": 4,
+      "kind": "equation",
+      "text": "α + β = γ ꞏ ΔH (2)",
+      "font_size": 11.0,
+      "bold": false,
+      "char_count": 18,
+      "extras": {
+        "number": "2",
+        "raw": "α + β = γ ꞏ ΔH (2)"
+      }
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "bbox": [
+        212.25,
+        216.84,
+        524.0,
+        229.12
+      ],
+      "column": 0,
+      "order": 5,
+      "kind": "equation",
+      "text": "k = A exp(­Ea / R T) ≤ k max (3)",
+      "font_size": 11.0,
+      "bold": false,
+      "char_count": 32,
+      "extras": {
+        "number": "3",
+        "raw": "k = A exp(­Ea / R T) ≤ k max (3)"
+      }
+    },
+    {
+      "id": "p1-b7",
+      "page": 1,
+      "bbox": [
+        56.0,
+        262.2,
+        459.66,
+        285.2
+      ],
+      "column": 0,
+      "order": 6,
+      "kind": "body",
+      "text": "Equation (2) is the only one that carries an entropy term; the others are isothermal and therefore depend on temperature through k alone.",
+      "font_size": 9.5,
+      "bold": false,
+      "char_count": 137
+    }
+  ],
+  "tables": [],
+  "figures": [],
+  "equations": [
+    {
+      "id": "p1-b4",
+      "page": 1,
+      "number": "1",
+      "raw": "E = m c^2 (1)",
+      "bbox": [
+        272.75,
+        148.84,
+        524.0,
+        161.12
+      ],
+      "latex_hint": "E = m c^2 (1)"
+    },
+    {
+      "id": "p1-b5",
+      "page": 1,
+      "number": "2",
+      "raw": "α + β = γ ꞏ ΔH (2)",
+      "bbox": [
+        253.5,
+        182.84,
+        524.0,
+        195.12
+      ],
+      "latex_hint": "\\\\alpha + \\\\beta = \\\\gamma ꞏ \\\\Delta H (2)"
+    },
+    {
+      "id": "p1-b6",
+      "page": 1,
+      "number": "3",
+      "raw": "k = A exp(­Ea / R T) ≤ k max (3)",
+      "bbox": [
+        212.25,
+        216.84,
+        524.0,
+        229.12
+      ],
+      "latex_hint": "k = A exp(­Ea / R T) \\leq k max (3)"
+    }
+  ],
+  "footnotes": [],
+  "caption_issues": [],
+  "provenance": {
+    "method": "pymupdf spans -> spanning-element band split -> column-major order inside each band -> column-aware paragraph merge (XY-cut fallback)",
+    "page_furniture_rule": "line in top/bottom 8.5% margin band whose digit-collapsed shape repeats on >=40% of pages (or is a bare folio)",
+    "table_rule": "pymupdf find_tables; cross-page continuation merged on matching column geometry",
+    "order_unit": "block ids are stable within a run and carry page + bbox"
+  },
+  "uncertainty": [],
+  "qc": {
+    "pages_with_text": 1,
+    "pages_total": 1,
+    "characters": 447,
+    "blocks": 7,
+    "blocks_by_kind": {
+      "body": 3,
+      "equation": 3,
+      "heading": 1
+    },
+    "tables": 0,
+    "figures": 0,
+    "equations": 3,
+    "footnotes": 0,
+    "running_heads_removed": 2,
+    "two_column_pages": 0,
+    "column_switches": 0,
+    "empty_blocks": [],
+    "checks": [
+      {
+        "id": "every-block-has-page-and-bbox",
+        "pass": true
+      },
+      {
+        "id": "no-empty-block",
+        "pass": true
+      },
+      {
+        "id": "reading-order-is-monotonic",
+        "pass": true
+      },
+      {
+        "id": "no-running-head-in-body",
+        "pass": true
+      },
+      {
+        "id": "single-block-columns-only",
+        "pass": true
+      }
+    ]
+  },
+  "plain_text": "===== page 1 =====\n[p1-b1] Journal of Synthetic Layout Studies, Vol. 12 (2026)\n[p1-b2] ## 4. Kinetic Model\n[p1-b3] The rate law follows from the equilibrium assumption. Writing the mass balance for the surface intermediate gives the expressions below, where the symbols keep their usual meaning.\n[p1-b4] $$ E = m c^2 (1)\n[p1-b5] $$ α + β = γ ꞏ ΔH (2)\n[p1-b6] $$ k = A exp(­Ea / R T) ≤ k max (3)\n[p1-b7] Equation (2) is the only one that carries an entropy term; the others are isothermal and therefore depend on temperature through k alone."
+}

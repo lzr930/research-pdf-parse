@@ -1,0 +1,41 @@
+{
+  "started": "2026-12-11T05:24:24+00:00",
+  "finished": "2026-12-11T05:24:38+00:00",
+  "wall_time_s": 13.7,
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "backend": {
+    "python": "3.13.14",
+    "pymupdf": "2.2",
+    "pdfplumber": true,
+    "pypdf": false,
+    "pillow": true,
+    "numpy": true,
+    "ocr": {
+      "pytesseract": false,
+      "rapidocr_onnxruntime": false,
+      "easyocr": false
+    },
+    "tables": "pymupdf.find_tables"
+  },
+  "selfcheck_ok": true,
+  "cases": {
+    "two_column": {
+      "result_sha256_16": "87c3ac645af7086c"
+    },
+    "table_merged": {
+      "result_sha256_16": "215ef0fce1070517"
+    },
+    "equations": {
+      "result_sha256_16": "bf569a354f495373"
+    },
+    "sections_refs": {
+      "result_sha256_16": "a72f9771ea62c060"
+    },
+    "scanned": {
+      "result_sha256_16": "06c92e523a50fcf1"
+    }
+  },
+  "harness": "reproduce.py",
+  "exit_code": 0
+}
