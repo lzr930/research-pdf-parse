@@ -69,7 +69,7 @@ examples/                a worked interface example (marked as an example)
 python src/reproduce.py     # ~13 s: corpus, 5 parses, self-check, comparison
 ```
 
-Writes `execution/run.log`, `execution/run.json`, `results/`, `characterization.json`,
+Writes `execution/run_log.md`, `execution/run.json`, `results/`, `characterization.json`,
 `bench/report/benchmark.md`.
 
 ## Dependencies

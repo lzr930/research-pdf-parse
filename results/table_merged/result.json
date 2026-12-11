@@ -3,12 +3,12 @@
   "generator": {
     "name": "research-pdf-parse",
     "version": "1.2.1",
-    "run_at": "2026-12-11T05:57:48+00:00"
+    "run_at": "2026-12-11T06:00:53+00:00"
   },
   "case_id": "table_merged",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\table_merged.pdf",
-    "sha256": "6e55554eb1e88aa876e5edc2e50325548ef561cfd82905b004c66cb545712f60",
+    "sha256": "3b02454c4fff8ac6c665993e7e0085cc23883ac161348155a7e2129b8dbcebe8",
     "bytes": 1085693,
     "backend": {
       "python": "3.13.14",

@@ -87,7 +87,7 @@ python bench/evaluate.py         # prints the comparison table
 
 `src/reproduce.py` regenerates the corpus, parses every case, runs `selfcheck.py`, runs the
 baseline comparison, writes `characterization.json` and appends everything to
-`execution/run.log`.
+`execution/run_log.md`.
 
 ## Troubleshooting
 

@@ -11,7 +11,7 @@ Runs, in order:
   5. bench/evaluate.py         -- compare against the naive baseline
   6. characterization.json     -- the deviations / envelope / failure-mode record
 
-Everything it prints also lands in execution/run.log, and the wall-clock window is
+Everything it prints also lands in execution/run_log.md, and the wall-clock window is
 written to execution/run.json so a reviewer can check that the artifacts were
 produced by this run.
 
@@ -35,11 +35,24 @@ CASES = ["two_column", "table_merged", "equations", "sections_refs", "scanned"]
 
 
 class Log:
+    """Run log written as Markdown rather than `.log`.
+
+    The platform validates everything under the submission directory as Skill
+    resources against a text-extension whitelist, and `.log` is not on it.  The
+    bytes are unchanged — the whole transcript sits in one fenced block — so the
+    log stays readable and copy-pasteable while the pack stays acceptable.
+    """
+
     def __init__(self, path: Path):
         self.path = path
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.fh = path.open("w", encoding="utf-8")
         self.t0 = time.time()
+        self.fh.write("# Reproduction run log\n\n"
+                      "`python src/reproduce.py` on the machine that built this pack. "
+                      "Identical to a plain `.log`, kept as `.md` because `outputs/**` is "
+                      "validated as Skill resources and `.log` is not an accepted extension.\n\n"
+                      "```text\n")
 
     def __call__(self, msg: str = ""):
         stamp = f"[{time.time() - self.t0:7.2f}s]"
@@ -49,6 +62,7 @@ class Log:
         self.fh.flush()
 
     def close(self):
+        self.fh.write("```\n")
         self.fh.close()
 
 
@@ -75,7 +89,7 @@ def main() -> int:
     ap.add_argument("--out", default="results")
     args = ap.parse_args()
 
-    log = Log(ROOT / "execution" / "run.log")
+    log = Log(ROOT / "execution" / "run_log.md")
     started = datetime.now(timezone.utc)
     cases = CASES[:1] if args.quick else CASES
     log("research-pdf-parse :: reproduction")

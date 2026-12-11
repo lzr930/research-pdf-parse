@@ -5,7 +5,7 @@
 Every step below corresponds to an action actually taken while building this
 submission.  Timestamps are the **mtime of the artifact the step produced**, and
 `tool_output` is the text the command really printed (quoted from
-`execution/run.log` or from the observed run).  Nothing is invented: steps that
+`execution/run_log.md` or from the observed run).  Nothing is invented: steps that
 produced no file are timestamped from the neighbouring artifact.
 
 The result is a faithful reconstruction, not a live recorder capture.  That
@@ -68,11 +68,11 @@ STEPS = [
     ("artifact", "Parser written", None, None, None, None,
      "scripts/pdfparse.py", "scripts/pdfparse.py"),
     ("tool_call", "Parse all five cases and self-check", None,
-     "reproduce", {"out": "results"}, None, "execution/run.log"),
+     "reproduce", {"out": "results"}, None, "execution/run_log.md"),
     ("tool_result", "Self check passes on every case", "Contract checker validates ids, page/bbox, "
      "per-page order density, qc counts, provenance and status/uncertainty consistency.", None, None,
      "selfcheck PASS; blocks 21/29/26/27 per case; no failures", None,
-     "execution/run.log"),
+     "execution/run_log.md"),
     ("tool_call", "Measure against the naive baseline", None,
      "evaluate", {"cases": "bench/cases", "runs": "results"}, None,
      "bench/report/benchmark.json"),

@@ -89,5 +89,5 @@ python scripts/selfcheck.py parse/result.json          # 先验证据库，再�
 | 规则文档 | `rules/answer_contract.md` |
 | 使用与方法说明 | `docs/USAGE.md`、`docs/METHOD.md`、`docs/LIMITS.md`、`docs/BENCHMARK.md` |
 | 最小调用示例 | `examples/case.json`、`examples/result.json`（已标注为示例，非正式案例结果） |
-| 运行证据 | `execution/run.log`、`execution/run.json`、`results/*/result.json`、`characterization.json`、`trace/trace.jsonl` |
+| 运行证据 | `execution/run_log.md`、`execution/run.json`、`results/*/result.json`、`characterization.json`、`trace/trace.jsonl` |
 | GitHub | `GITHUB_URL.txt` |
