@@ -107,26 +107,26 @@
     {
       "id": "p2-b18",
       "page": 2,
-      "kind": "heading",
-      "preview": "Acknowledgements"
+      "kind": "body",
+      "preview": "S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface."
     },
     {
       "id": "p2-b19",
       "page": 2,
       "kind": "body",
-      "preview": "The authors thank the synthetic layout facility for beam time."
+      "preview": "S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study."
     },
     {
       "id": "p2-b20",
       "page": 2,
-      "kind": "body",
-      "preview": "S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface."
+      "kind": "heading",
+      "preview": "Acknowledgements"
     },
     {
       "id": "p2-b21",
       "page": 2,
       "kind": "body",
-      "preview": "S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study."
+      "preview": "The authors thank the synthetic layout facility for beam time."
     }
   ]
 }

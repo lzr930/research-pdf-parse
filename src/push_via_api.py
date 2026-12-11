@@ -20,7 +20,7 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", "__pycache__", "bench/runs", "bench/cases"}
+SKIP_DIRS = {".git", "__pycache__", "bench/runs"}
 
 
 def call(args: list[str], payload: dict | None = None) -> dict:

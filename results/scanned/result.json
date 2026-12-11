@@ -2,13 +2,13 @@
   "contract": "research-pdf-parse/result@1",
   "generator": {
     "name": "research-pdf-parse",
-    "version": "1.2.0",
-    "run_at": "2026-12-11T05:24:37+00:00"
+    "version": "1.2.1",
+    "run_at": "2026-12-11T05:46:18+00:00"
   },
   "case_id": "scanned",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\scanned.pdf",
-    "sha256": "811ecbb611aecd07bc89c551f847eb73949ce0e68ee5276ea13e3ea32f8a754b",
+    "sha256": "58e65d2fa8938c6b86ca30a2d78b6acdb38c7f11a72e9c4a7507f763eed7ae67",
     "bytes": 11602687,
     "backend": {
       "python": "3.13.14",

@@ -2,7 +2,7 @@
 [p1-b1] Journal of Synthetic Layout Studies, Vol. 12 (2026)
 [p1-b2] # Structure Recovery in Single Column Articles
 [p1-b3] A. Author and B. Author
-[p1-b4] 1. Introduction
+[p1-b4] ## 1. Introduction
 [p1-b5] Reading order is not a property of the text stream; it is a property of the page. A reader that ignores the page has to guess, and a guess that is wrong cannot be detected downstream.
 [p1-b6] ## 1.1 Background
 [p1-b7] Earlier work on layout analysis used the XY­cut recursion, which fails when two columns share a paragraph boundary, exactly the case a journal produces on almost every page.

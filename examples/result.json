@@ -2,7 +2,7 @@
   "case_id": "example-two-column",
   "skill": {
     "name": "research-pdf-parse",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "input_sha256": "b1894ae012aa14bce1c647408a1d2661159a3ca39bf9891ca5616f5eadadef75",
     "pages": 2
   },

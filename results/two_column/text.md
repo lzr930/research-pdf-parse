@@ -19,7 +19,7 @@
 [p2-b15] ## 3. Results and Discussion
 [p2-b16] S07 Kinetic orders were obtained by varying the partial pressure of each reactant while holding the others fixed, and fitting the logarithm of the rate against the logarithm of the pressure.
 [p2-b17] S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures.
-[p2-b18] ## Acknowledgements
-[p2-b19] The authors thank the synthetic layout facility for beam time.
-[p2-b20] S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.
-[p2-b21] S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study.
+[p2-b18] S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.
+[p2-b19] S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study.
+[p2-b20] ## Acknowledgements
+[p2-b21] The authors thank the synthetic layout facility for beam time.

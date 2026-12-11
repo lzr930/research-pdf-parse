@@ -2,13 +2,13 @@
   "contract": "research-pdf-parse/result@1",
   "generator": {
     "name": "research-pdf-parse",
-    "version": "1.2.0",
-    "run_at": "2026-12-11T05:24:34+00:00"
+    "version": "1.2.1",
+    "run_at": "2026-12-11T05:46:16+00:00"
   },
   "case_id": "sections_refs",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\sections_refs.pdf",
-    "sha256": "9c5b256f49c49603f00d71bcb4629baa10a41782689170f541ec6a45ec36e5a1",
+    "sha256": "87d44cae0b27e496ee0f46c1508b5ce71788c501c2d3e8b8674f9b48e30cdbf4",
     "bytes": 2108814,
     "backend": {
       "python": "3.13.14",
@@ -59,12 +59,11 @@
     "title_block": "p1-b2",
     "authors": [
       {
-        "text": "A. Author and B. Author, 1. Introduction",
+        "text": "A. Author and B. Author",
         "block": "p1-b3",
         "page": 1,
         "blocks": [
-          "p1-b3",
-          "p1-b4"
+          "p1-b3"
         ]
       }
     ],
@@ -72,6 +71,20 @@
     "abstract": null,
     "keywords": [],
     "sections": [
+      {
+        "title": "1. Introduction",
+        "level": 1,
+        "block": "p1-b4",
+        "page": 1,
+        "bbox": [
+          56.0,
+          147.14,
+          139.22,
+          160.53
+        ],
+        "char_count": 183,
+        "depth": 0
+      },
       {
         "title": "1.1 Background",
         "level": 2,
@@ -84,7 +97,7 @@
           216.02
         ],
         "char_count": 173,
-        "depth": 0
+        "depth": 1
       },
       {
         "title": "1.2 Scope of this work",
@@ -98,7 +111,7 @@
           270.32
         ],
         "char_count": 147,
-        "depth": 0
+        "depth": 1
       },
       {
         "title": "2. Methods",
@@ -145,37 +158,55 @@
     ],
     "section_tree": [
       {
-        "title": "1.1 Background",
-        "level": 2,
-        "block": "p1-b6",
+        "title": "1. Introduction",
+        "level": 1,
+        "block": "p1-b4",
         "page": 1,
         "bbox": [
           56.0,
-          204.3,
-          134.7,
-          216.02
+          147.14,
+          139.22,
+          160.53
         ],
-        "char_count": 173,
-        "children": [],
-        "blocks": [
-          "p1-b7"
-        ]
-      },
-      {
-        "title": "1.2 Scope of this work",
-        "level": 2,
-        "block": "p1-b8",
-        "page": 1,
-        "bbox": [
-          56.0,
-          258.6,
-          166.73,
-          270.32
+        "char_count": 183,
+        "children": [
+          {
+            "title": "1.1 Background",
+            "level": 2,
+            "block": "p1-b6",
+            "page": 1,
+            "bbox": [
+              56.0,
+              204.3,
+              134.7,
+              216.02
+            ],
+            "char_count": 173,
+            "children": [],
+            "blocks": [
+              "p1-b7"
+            ]
+          },
+          {
+            "title": "1.2 Scope of this work",
+            "level": 2,
+            "block": "p1-b8",
+            "page": 1,
+            "bbox": [
+              56.0,
+              258.6,
+              166.73,
+              270.32
+            ],
+            "char_count": 147,
+            "children": [],
+            "blocks": [
+              "p1-b9"
+            ]
+          }
         ],
-        "char_count": 147,
-        "children": [],
         "blocks": [
-          "p1-b9"
+          "p1-b5"
         ]
       },
       {
@@ -355,7 +386,7 @@
       ],
       "column": 0,
       "order": 3,
-      "kind": "authors",
+      "kind": "heading",
       "text": "1. Introduction",
       "font_size": 12.0,
       "bold": true,
@@ -652,9 +683,9 @@
     "blocks": 18,
     "blocks_by_kind": {
       "body": 9,
-      "heading": 5,
-      "authors": 2,
+      "heading": 6,
       "title": 1,
+      "authors": 1,
       "footnote": 1
     },
     "tables": 0,
@@ -688,5 +719,5 @@
       }
     ]
   },
-  "plain_text": "===== page 1 =====\n[p1-b1] Journal of Synthetic Layout Studies, Vol. 12 (2026)\n[p1-b2] # Structure Recovery in Single Column Articles\n[p1-b3] A. Author and B. Author\n[p1-b4] 1. Introduction\n[p1-b5] Reading order is not a property of the text stream; it is a property of the page. A reader that ignores the page has to guess, and a guess that is wrong cannot be detected downstream.\n[p1-b6] ## 1.1 Background\n[p1-b7] Earlier work on layout analysis used the XY­cut recursion, which fails when two columns share a paragraph boundary, exactly the case a journal produces on almost every page.\n[p1-b8] ## 1.2 Scope of this work\n[p1-b9] We restrict ourselves to born­digital journal pages with a text layer, and report image­only pages as unread rather than guessing at their content.\n[p1-b10] ## 2. Methods\n[p1-b11] Each page is segmented at spanning elements, then read column by column inside each band, and every block keeps its page and bbox.\n[p1-b12] ## 2.1 Apparatus\n[p1-b13] All measurements were made with the tool versions recorded in the run log, so a second run can reproduce the numbers.\n[p1-b14] ## References\n[p1-b15] [1] A. Author, B. Author, Layout aware extraction of journal articles, Journal of Synthetic Layout Studies 11\n[p1-b16] (2025) 1­14. [2] C. Author, Reading order recovery with recursive XY­cut, Proceedings of the Layout Workshop (2024) 33­41. [3] D. Author, E. Author, Tables that cross a page break, Journal of Synthetic Layout Studies 12 (2026)\n[p1-b17] 55­70. [4] F. Author, A note on running heads and folios, Technical Report TR­99, Example University, 2023.\n[p1-b18] [^] 1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345."
+  "plain_text": "===== page 1 =====\n[p1-b1] Journal of Synthetic Layout Studies, Vol. 12 (2026)\n[p1-b2] # Structure Recovery in Single Column Articles\n[p1-b3] A. Author and B. Author\n[p1-b4] ## 1. Introduction\n[p1-b5] Reading order is not a property of the text stream; it is a property of the page. A reader that ignores the page has to guess, and a guess that is wrong cannot be detected downstream.\n[p1-b6] ## 1.1 Background\n[p1-b7] Earlier work on layout analysis used the XY­cut recursion, which fails when two columns share a paragraph boundary, exactly the case a journal produces on almost every page.\n[p1-b8] ## 1.2 Scope of this work\n[p1-b9] We restrict ourselves to born­digital journal pages with a text layer, and report image­only pages as unread rather than guessing at their content.\n[p1-b10] ## 2. Methods\n[p1-b11] Each page is segmented at spanning elements, then read column by column inside each band, and every block keeps its page and bbox.\n[p1-b12] ## 2.1 Apparatus\n[p1-b13] All measurements were made with the tool versions recorded in the run log, so a second run can reproduce the numbers.\n[p1-b14] ## References\n[p1-b15] [1] A. Author, B. Author, Layout aware extraction of journal articles, Journal of Synthetic Layout Studies 11\n[p1-b16] (2025) 1­14. [2] C. Author, Reading order recovery with recursive XY­cut, Proceedings of the Layout Workshop (2024) 33­41. [3] D. Author, E. Author, Tables that cross a page break, Journal of Synthetic Layout Studies 12 (2026)\n[p1-b17] 55­70. [4] F. Author, A note on running heads and folios, Technical Report TR­99, Example University, 2023.\n[p1-b18] [^] 1 Corresponding author. Email: a.author@example.edu. This work was supported by grant 12345."
 }

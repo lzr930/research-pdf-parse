@@ -2,13 +2,13 @@
   "contract": "research-pdf-parse/result@1",
   "generator": {
     "name": "research-pdf-parse",
-    "version": "1.2.0",
-    "run_at": "2026-12-11T05:24:28+00:00"
+    "version": "1.2.1",
+    "run_at": "2026-12-11T05:46:09+00:00"
   },
   "case_id": "two_column",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\two_column.pdf",
-    "sha256": "e6d5c5bc6672fbcc6fe6524a1b710988477cd27bde4d89d4b4af4cb128c921c4",
+    "sha256": "4a07fc697d412ee15848cd9c4d5f8876735efe1a2994bcf044618dcc6c2753e4",
     "bytes": 2116290,
     "backend": {
       "python": "3.13.14",
@@ -126,13 +126,13 @@
           192.18,
           92.32
         ],
-        "char_count": 347,
+        "char_count": 612,
         "depth": 0
       },
       {
         "title": "Acknowledgements",
         "level": 1,
-        "block": "p2-b18",
+        "block": "p2-b20",
         "page": 2,
         "bbox": [
           56.0,
@@ -140,7 +140,7 @@
           149.84,
           271.31
         ],
-        "char_count": 327,
+        "char_count": 62,
         "depth": 0
       }
     ],
@@ -197,17 +197,19 @@
           192.18,
           92.32
         ],
-        "char_count": 347,
+        "char_count": 612,
         "children": [],
         "blocks": [
           "p2-b16",
-          "p2-b17"
+          "p2-b17",
+          "p2-b18",
+          "p2-b19"
         ]
       },
       {
         "title": "Acknowledgements",
         "level": 1,
-        "block": "p2-b18",
+        "block": "p2-b20",
         "page": 2,
         "bbox": [
           56.0,
@@ -215,11 +217,9 @@
           149.84,
           271.31
         ],
-        "char_count": 327,
+        "char_count": 62,
         "children": [],
         "blocks": [
-          "p2-b19",
-          "p2-b20",
           "p2-b21"
         ]
       }
@@ -447,7 +447,7 @@
         504.75,
         335.8
       ],
-      "column": 1,
+      "column": 0,
       "order": 8,
       "kind": "body",
       "text": "S03 Reaction rates were extracted from the differential reactor at conversion below five percent so that the plug flow assumption holds over the whole bed length.",
@@ -464,7 +464,7 @@
         501.08,
         403.8
       ],
-      "column": 1,
+      "column": 0,
       "order": 9,
       "kind": "body",
       "text": "S04 Selectivity toward the desired product exceeds ninety percent for every sample, and no sintering is visible in the electron micrographs taken after twenty hours on stream.",
@@ -519,7 +519,7 @@
         517.97,
         519.4
       ],
-      "column": 1,
+      "column": 0,
       "order": 12,
       "kind": "body",
       "text": "S06 Turnover frequencies normalised per surface metal atom cluster within a factor of 1.3, so the active site count is comparable.",
@@ -607,48 +607,13 @@
       "id": "p2-b18",
       "page": 2,
       "bbox": [
-        56.0,
-        260.15,
-        149.84,
-        271.31
-      ],
-      "column": 0,
-      "order": 3,
-      "kind": "heading",
-      "text": "Acknowledgements",
-      "font_size": 10.0,
-      "bold": true,
-      "char_count": 16,
-      "level": 1
-    },
-    {
-      "id": "p2-b19",
-      "page": 2,
-      "bbox": [
-        56.0,
-        277.06,
-        295.42,
-        287.1
-      ],
-      "column": 0,
-      "order": 4,
-      "kind": "body",
-      "text": "The authors thank the synthetic layout facility for beam time.",
-      "font_size": 9.0,
-      "bold": false,
-      "char_count": 62
-    },
-    {
-      "id": "p2-b20",
-      "page": 2,
-      "bbox": [
         309.5,
         109.4,
         505.83,
         144.8
       ],
       "column": 1,
-      "order": 5,
+      "order": 3,
       "kind": "body",
       "text": "S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.",
       "font_size": 9.5,
@@ -656,7 +621,7 @@
       "char_count": 137
     },
     {
-      "id": "p2-b21",
+      "id": "p2-b19",
       "page": 2,
       "bbox": [
         309.5,
@@ -665,12 +630,53 @@
         200.4
       ],
       "column": 1,
-      "order": 6,
+      "order": 4,
       "kind": "body",
       "text": "S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study.",
       "font_size": 9.5,
       "bold": false,
       "char_count": 128
+    },
+    {
+      "id": "p2-b20",
+      "page": 2,
+      "bbox": [
+        56.0,
+        260.15,
+        149.84,
+        271.31
+      ],
+      "column": 0,
+      "order": 5,
+      "kind": "heading",
+      "text": "Acknowledgements",
+      "font_size": 10.0,
+      "bold": true,
+      "char_count": 16,
+      "level": 1,
+      "extras": {
+        "trailing_span": true
+      }
+    },
+    {
+      "id": "p2-b21",
+      "page": 2,
+      "bbox": [
+        56.0,
+        277.06,
+        295.42,
+        287.1
+      ],
+      "column": 0,
+      "order": 6,
+      "kind": "body",
+      "text": "The authors thank the synthetic layout facility for beam time.",
+      "font_size": 9.0,
+      "bold": false,
+      "char_count": 62,
+      "extras": {
+        "trailing_span": true
+      }
     }
   ],
   "tables": [],
@@ -719,7 +725,7 @@
     "footnotes": 0,
     "running_heads_removed": 6,
     "two_column_pages": 1,
-    "column_switches": 5,
+    "column_switches": 1,
     "empty_blocks": [],
     "checks": [
       {
@@ -744,5 +750,5 @@
       }
     ]
   },
-  "plain_text": "===== page 1 =====\n[p1-b1] # Column­interleaving in Layout Extraction: A Controlled Study\n[p1-b2] A. Author, B. Author and C. Author\n[p1-b3] Department of Synthetic Chemistry, Example University, 1000 Example City, Country\n[p1-b4] ## Abstract\n[p1-b5] Two­column journal pages are the most common layout in the physical sciences and the most common source of extraction error. When the content stream does not follow the visual order, a naive reader returns the two columns interleaved, producing sentences that were never written. We quantify that failure on a controlled page and show that a geometry first reader removes it entirely.\n[p1-b6] Keywords: layout analysis; reading order; two column; evaluation\n[p1-b7] S01 Surface reconstruction of the catalyst was measured after each cycle by X­ray photoelectron spectroscopy. The binding energy of the metal centre shifted by 0.4 eV, which we attribute to oxygen loss.\n[p1-b8] S02 The shift is reproducible across three independent batches, and the standard deviation of the fitted peak position stays below 0.05 eV, so the effect is well above instrumental drift.\n[p1-b9] S03 Reaction rates were extracted from the differential reactor at conversion below five percent so that the plug flow assumption holds over the whole bed length.\n[p1-b10] S04 Selectivity toward the desired product exceeds ninety percent for every sample, and no sintering is visible in the electron micrographs taken after twenty hours on stream.\n[p1-b11] ## 2. Experimental Methods\n[p1-b12] S05 A control sample kept under inert atmosphere shows no shift at all, which rules out beam damage as the origin of the observation.\n[p1-b13] S06 Turnover frequencies normalised per surface metal atom cluster within a factor of 1.3, so the active site count is comparable.\n[p1-b14] > Fig. 1. Artist's impression of the reactor used throughout.\n\n\n===== page 2 =====\n[p2-b15] ## 3. Results and Discussion\n[p2-b16] S07 Kinetic orders were obtained by varying the partial pressure of each reactant while holding the others fixed, and fitting the logarithm of the rate against the logarithm of the pressure.\n[p2-b17] S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures.\n[p2-b18] ## Acknowledgements\n[p2-b19] The authors thank the synthetic layout facility for beam time.\n[p2-b20] S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.\n[p2-b21] S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study."
+  "plain_text": "===== page 1 =====\n[p1-b1] # Column­interleaving in Layout Extraction: A Controlled Study\n[p1-b2] A. Author, B. Author and C. Author\n[p1-b3] Department of Synthetic Chemistry, Example University, 1000 Example City, Country\n[p1-b4] ## Abstract\n[p1-b5] Two­column journal pages are the most common layout in the physical sciences and the most common source of extraction error. When the content stream does not follow the visual order, a naive reader returns the two columns interleaved, producing sentences that were never written. We quantify that failure on a controlled page and show that a geometry first reader removes it entirely.\n[p1-b6] Keywords: layout analysis; reading order; two column; evaluation\n[p1-b7] S01 Surface reconstruction of the catalyst was measured after each cycle by X­ray photoelectron spectroscopy. The binding energy of the metal centre shifted by 0.4 eV, which we attribute to oxygen loss.\n[p1-b8] S02 The shift is reproducible across three independent batches, and the standard deviation of the fitted peak position stays below 0.05 eV, so the effect is well above instrumental drift.\n[p1-b9] S03 Reaction rates were extracted from the differential reactor at conversion below five percent so that the plug flow assumption holds over the whole bed length.\n[p1-b10] S04 Selectivity toward the desired product exceeds ninety percent for every sample, and no sintering is visible in the electron micrographs taken after twenty hours on stream.\n[p1-b11] ## 2. Experimental Methods\n[p1-b12] S05 A control sample kept under inert atmosphere shows no shift at all, which rules out beam damage as the origin of the observation.\n[p1-b13] S06 Turnover frequencies normalised per surface metal atom cluster within a factor of 1.3, so the active site count is comparable.\n[p1-b14] > Fig. 1. Artist's impression of the reactor used throughout.\n\n\n===== page 2 =====\n[p2-b15] ## 3. Results and Discussion\n[p2-b16] S07 Kinetic orders were obtained by varying the partial pressure of each reactant while holding the others fixed, and fitting the logarithm of the rate against the logarithm of the pressure.\n[p2-b17] S08 The apparent activation energy is 62 kJ per mole with a confidence interval of plus or minus 4 kJ per mole from the Arrhenius fit over five temperatures.\n[p2-b18] S09 Apparent orders of one half in oxygen and zero in the hydrocarbon indicate that oxygen dissociation is rate limiting on this surface.\n[p2-b19] S10 This assignment agrees with the isotopic exchange experiment reported in the supplementary information of our earlier study.\n[p2-b20] ## Acknowledgements\n[p2-b21] The authors thank the synthetic layout facility for beam time."
 }

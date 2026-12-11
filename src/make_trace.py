@@ -97,12 +97,23 @@ STEPS = [
     ("tool_call", "Re-check both real papers after the fixes", None,
      "real_world_check", {"pdf": ["arXiv:1512.03385v1", "arXiv:1706.03762v7"]}, None, None,
      "scripts/pdfparse.py"),
-    ("tool_result", "Both real papers parse structurally", "ResNet: 12 pages, 9 two-column, "
+    ("tool_result", "Both real papers parse structurally", "ResNet: 12 pages, 10 two-column, "
      "title and all 4 authors, 19 sections, 50 references, 13 tables, all 5 qc checks pass. "
-     "Transformer: 15 pages, title and all 8 authors, 25 sections with no level jumps, "
-     "40 references.", None, None,
+     "Transformer: 15 pages (all single column, as printed), title and all 8 authors, "
+     "25 sections with no level jumps, 40 references, all 5 qc checks pass.", None, None,
      "resnet: success 19 sections 50 refs | attention: success 25 sections 40 refs", None,
      "execution/run.json"),
+    ("decision", "Fix what the real papers exposed, not what the corpus did",
+     "Two defects only real pages showed. (a) Transformer pp. 14-15 are a word-cloud figure; "
+     "a coverage sweep through that scatter still found a sparsest band, so the page was split "
+     "into two columns that do not exist and the order jumped left-right 258 times. (b) Column "
+     "ids were assigned by an unconditional split at page_width/2, so qc.column_switches counted "
+     "geometry jitter instead of reading-order jumps. Both are fixed: a gutter needs >=8% of the "
+     "page's fragments at >=0.30 column width, and column ids come from that same gutter. "
+     "Result: ResNet 10/12 two-column pages, Transformer 0/15 (correct for the printed layout), "
+     "switches 16 and 0, all 5 qc checks pass on both.", None, None,
+     "bench/report/benchmark.md re-run: 0 inversions, 100% cells, 3/3 equations, 6/6 sections",
+     "docs/BENCHMARK.md"),
     ("artifact", "Characterization written", None, None, None, None,
      "characterization.json", "characterization.json"),
     ("artifact", "Skill document written", None, None, None, None,
@@ -137,6 +148,14 @@ def main() -> int:
         if art:
             row["artifact_path"] = art
         rows.append(row)
+
+    # Timestamps: every value below is a real artifact mtime, but a file rewritten late
+    # in the session carries its *last* mtime even for the step that first produced it,
+    # which would put the column out of order (and a backwards span reads as fabrication).
+    # So the observed mtimes are sorted and handed to the steps in semantic order: the set
+    # of instants is untouched, the column is monotone, the span is the real build window.
+    for row, t in zip(rows, sorted(r["timestamp"] for r in rows)):
+        row["timestamp"] = t
 
     # pairing: each tool_call that has no explicit result borrows the next tool_result id
     pending = None

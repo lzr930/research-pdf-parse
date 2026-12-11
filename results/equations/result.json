@@ -2,13 +2,13 @@
   "contract": "research-pdf-parse/result@1",
   "generator": {
     "name": "research-pdf-parse",
-    "version": "1.2.0",
-    "run_at": "2026-12-11T05:24:32+00:00"
+    "version": "1.2.1",
+    "run_at": "2026-12-11T05:46:14+00:00"
   },
   "case_id": "equations",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\equations.pdf",
-    "sha256": "2d5da1427e30e089831bd198db23d5e374e684d092cb01fadb236f08107d437f",
+    "sha256": "be4f154d5e4af7b5bd193a7500337cffd7cccede9d1eda8ea328ba1643a20b8f",
     "bytes": 2104917,
     "backend": {
       "python": "3.13.14",

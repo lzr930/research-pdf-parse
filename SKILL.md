@@ -1,7 +1,7 @@
 ---
 name: research-pdf-parse
 description: Layout-aware reading of scientific PDFs for an agent that must answer questions and cite evidence. Use when a task hands you a research paper PDF and asks you to read, translate, extract, summarise or verify something in it, or when you must produce a structured record of a document (sections, tables, equations, captions, references) with page-level provenance. Handles two-column reading order, running heads, merged-cell tables, equation labels, bibliography splitting and image-only pages without inventing text.
-version: 1.2.0
+version: 1.2.1
 entry: scripts/pdfparse.py
 ---
 

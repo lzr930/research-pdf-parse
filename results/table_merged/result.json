@@ -2,13 +2,13 @@
   "contract": "research-pdf-parse/result@1",
   "generator": {
     "name": "research-pdf-parse",
-    "version": "1.2.0",
-    "run_at": "2026-12-11T05:24:30+00:00"
+    "version": "1.2.1",
+    "run_at": "2026-12-11T05:46:11+00:00"
   },
   "case_id": "table_merged",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\table_merged.pdf",
-    "sha256": "932e8ea0cd576553b8954865b08eb24e35e614963d5adc873860e00280ea5a6b",
+    "sha256": "c6266843b056d57989f2e2afd1b6e90f2232ee056b45f983c6d997fa2d2b957f",
     "bytes": 1085693,
     "backend": {
       "python": "3.13.14",

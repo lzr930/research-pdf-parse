@@ -1,5 +1,19 @@
 [
   {
+    "title": "1. Introduction",
+    "level": 1,
+    "block": "p1-b4",
+    "page": 1,
+    "bbox": [
+      56.0,
+      147.14,
+      139.22,
+      160.53
+    ],
+    "char_count": 183,
+    "depth": 0
+  },
+  {
     "title": "1.1 Background",
     "level": 2,
     "block": "p1-b6",
@@ -11,7 +25,7 @@
       216.02
     ],
     "char_count": 173,
-    "depth": 0
+    "depth": 1
   },
   {
     "title": "1.2 Scope of this work",
@@ -25,7 +39,7 @@
       270.32
     ],
     "char_count": 147,
-    "depth": 0
+    "depth": 1
   },
   {
     "title": "2. Methods",

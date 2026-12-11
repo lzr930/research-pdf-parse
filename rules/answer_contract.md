@@ -20,7 +20,7 @@ layer 2 as an uncertainty entry, because layer 1 is the only thing that can be r
 ```jsonc
 {
   "case_id": "case-3",                       // required, copied through unchanged
-  "skill": {"name": "research-pdf-parse", "version": "1.2.0",
+  "skill": {"name": "research-pdf-parse", "version": "1.2.1",
             "input_sha256": "…", "pages": 12},
 
   // ---- whatever the case's output_contract asks for, verbatim ----
@@ -44,7 +44,7 @@ layer 2 as an uncertainty entry, because layer 1 is the only thing that can be r
      "severity": "medium"}
   ],
   "provenance": {
-    "method": "research-pdf-parse 1.2.0 (band split + column-major order)",
+    "method": "research-pdf-parse 1.2.1 (band split + column-major order)",
     "extracted_at": "2026-12-11T05:12:44Z",
     "parser_record": "work/parse/result.json"
   }

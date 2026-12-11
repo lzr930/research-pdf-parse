@@ -79,16 +79,16 @@ paper — so this is a **structural report a human can audit**, not a score.
 |---|---|---|
 | sha256 (16) | `1e0651b6810ecba3` | `bdfaa68d8984f0dc` |
 | status | success, 12 pages | success, 15 pages |
-| two-column pages detected | 9 of 12 | 2 of 15 (the rest are single column — correct for NeurIPS) |
+| two-column pages detected | 10 of 12 | 0 of 15 (the paper is single column throughout — correct for NeurIPS) |
 | title | Deep Residual Learning for Image Recognition | Attention Is All You Need |
 | authors | Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun | all 8, with the `∗`/`†` markers kept |
 | sections / level jumps | 19 / one jump (1→3) | 25 / none |
 | references | 50 | 40 |
 | tables / figures / captions | 13 / 4 / 27 | 4 / 6 / 10 |
-| equations | 2 numbered | 1 numbered |
+| equations | 2 numbered | 2 numbered (the multi-line eq. 1 is not attributed — see limits) |
 | qc checks | all 5 pass | all 5 pass |
 
-Four things this check caught that the synthetic corpus did not:
+Five things this check caught that the synthetic corpus did not:
 
 1. **The title was the arXiv margin stamp.** `arXiv:1512.03385v1 [cs.CV] 10 Dec 2015` is
    large, at the top, and left of the text block. It is now excluded by a stamp test plus a
@@ -102,7 +102,16 @@ Four things this check caught that the synthetic corpus did not:
 4. **Strict "empty gutter" detection failed on every real page**, because one spanning
    caption or one equation crossing the middle was enough to close the band. The gutter is
    now found by coverage sweep with a 6% crossing tolerance. Without this fix, nine of the
-   twelve ResNet pages were read as single column.
+   twelve ResNet pages were read as single column (now ten).
+5. **A word-cloud figure was read as two columns.** Transformer pp. 14–15 are a scatter of
+   single words inside a diagram — `what`, `Law`, `just this`. A coverage sweep through that
+   scatter still finds a sparsest band, so the page was split into a "left column" and a
+   "right column" that do not exist, and the reading order jumped left-right-left 258 times.
+   The gutter is now only accepted on a page whose fragments are actually near a column
+   width (≥8% of them ≥0.30 of the page width); both pages are single column now, and
+   `qc.column_switches` on that paper is 0. `column` ids also come from that same gutter
+   instead of an unconditional split at `page_width / 2`, so `column_switches` measures the
+   reading order and not the geometry.
 
 Reproduce on your own PDF:
 

@@ -7,3 +7,6 @@ parse_out/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Submission bundle, written outside the repo by --bundle-out
+playground-arm*.zip

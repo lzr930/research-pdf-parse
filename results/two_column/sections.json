@@ -38,13 +38,13 @@
       192.18,
       92.32
     ],
-    "char_count": 347,
+    "char_count": 612,
     "depth": 0
   },
   {
     "title": "Acknowledgements",
     "level": 1,
-    "block": "p2-b18",
+    "block": "p2-b20",
     "page": 2,
     "bbox": [
       56.0,
@@ -52,7 +52,7 @@
       149.84,
       271.31
     ],
-    "char_count": 327,
+    "char_count": 62,
     "depth": 0
   }
 ]

@@ -1,203 +1,203 @@
 [   0.00s] research-pdf-parse :: reproduction
-[   0.00s] started      2026-12-11T05:24:24+00:00
-[   0.15s] python       3.13.14 on Windows-11-10.0.26300-SP0
-[   0.15s] repo root    C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission
+[   0.00s] started      2026-12-11T05:46:05+00:00
+[   0.14s] python       3.13.14 on Windows-11-10.0.26300-SP0
+[   0.14s] repo root    C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission
 
-[   0.15s] == 1. backend doctor
-[   0.15s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py --doctor
-[   1.21s]   | {
-[   1.21s]   |   "python": "3.13.14",
-[   1.21s]   |   "pymupdf": "2.2",
-[   1.21s]   |   "pdfplumber": true,
-[   1.21s]   |   "pypdf": false,
-[   1.21s]   |   "pillow": true,
-[   1.21s]   |   "numpy": true,
-[   1.21s]   |   "ocr": {
-[   1.21s]   |     "pytesseract": false,
-[   1.21s]   |     "rapidocr_onnxruntime": false,
-[   1.21s]   |     "easyocr": false
-[   1.21s]   |   },
-[   1.21s]   |   "tables": "pymupdf.find_tables"
-[   1.21s]   | }
-[   1.21s]   | 
-[   1.21s]   | NOTE: no OCR engine found. Scanned pages will be reported as unread (status=partial), never guessed. Options: pip install pytesseract + tesseract binary.
-[   1.21s]   -> exit 0
+[   0.14s] == 1. backend doctor
+[   0.14s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py --doctor
+[   1.37s]   | {
+[   1.37s]   |   "python": "3.13.14",
+[   1.37s]   |   "pymupdf": "2.2",
+[   1.37s]   |   "pdfplumber": true,
+[   1.37s]   |   "pypdf": false,
+[   1.37s]   |   "pillow": true,
+[   1.37s]   |   "numpy": true,
+[   1.37s]   |   "ocr": {
+[   1.37s]   |     "pytesseract": false,
+[   1.37s]   |     "rapidocr_onnxruntime": false,
+[   1.37s]   |     "easyocr": false
+[   1.37s]   |   },
+[   1.37s]   |   "tables": "pymupdf.find_tables"
+[   1.37s]   | }
+[   1.37s]   | 
+[   1.37s]   | NOTE: no OCR engine found. Scanned pages will be reported as unread (status=partial), never guessed. Options: pip install pytesseract + tesseract binary.
+[   1.37s]   -> exit 0
 
-[   1.21s] == 2. author the synthetic corpus
-[   1.21s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe bench/make_cases.py
-[   2.17s]   | {
-[   2.17s]   |   "ok": true,
-[   2.17s]   |   "dir": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases",
-[   2.17s]   |   "files": [
-[   2.17s]   |     "equations.pdf",
-[   2.17s]   |     "expected.json",
-[   2.17s]   |     "scanned.pdf",
-[   2.17s]   |     "sections_refs.pdf",
-[   2.17s]   |     "table_merged.pdf",
-[   2.17s]   |     "two_column.pdf"
-[   2.17s]   |   ]
-[   2.17s]   | }
-[   2.17s]   -> exit 0
+[   1.37s] == 2. author the synthetic corpus
+[   1.37s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe bench/make_cases.py
+[   2.39s]   | {
+[   2.39s]   |   "ok": true,
+[   2.39s]   |   "dir": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases",
+[   2.39s]   |   "files": [
+[   2.39s]   |     "equations.pdf",
+[   2.39s]   |     "expected.json",
+[   2.39s]   |     "scanned.pdf",
+[   2.39s]   |     "sections_refs.pdf",
+[   2.39s]   |     "table_merged.pdf",
+[   2.39s]   |     "two_column.pdf"
+[   2.39s]   |   ]
+[   2.39s]   | }
+[   2.39s]   -> exit 0
 
-[   2.17s] == 3. parse every case
-[   2.17s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\two_column.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\two_column
-[   4.34s]   | {
-[   4.34s]   |   "status": "success",
-[   4.34s]   |   "pages": 2,
-[   4.34s]   |   "blocks": 21,
-[   4.34s]   |   "chars": 2417,
-[   4.34s]   |   "tables": 0,
-[   4.34s]   |   "figures": 0,
-[   4.34s]   |   "sections": 4,
-[   4.34s]   |   "references": 0,
-[   4.34s]   |   "warnings": 1,
-[   4.34s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\two_column"
-[   4.34s]   | }
-[   4.34s]   -> exit 0
-[   4.34s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\table_merged.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\table_merged
-[   6.35s]   | {
-[   6.35s]   |   "status": "success",
-[   6.35s]   |   "pages": 1,
-[   6.35s]   |   "blocks": 2,
-[   6.35s]   |   "chars": 199,
-[   6.35s]   |   "tables": 1,
-[   6.35s]   |   "figures": 0,
-[   6.35s]   |   "sections": 0,
-[   6.35s]   |   "references": 0,
-[   6.35s]   |   "warnings": 1,
-[   6.35s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\table_merged"
-[   6.35s]   | }
-[   6.35s]   -> exit 0
-[   6.35s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\equations.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\equations
-[   8.40s]   | {
-[   8.40s]   |   "status": "success",
-[   8.40s]   |   "pages": 1,
-[   8.40s]   |   "blocks": 7,
-[   8.40s]   |   "chars": 447,
-[   8.40s]   |   "tables": 0,
-[   8.40s]   |   "figures": 0,
-[   8.40s]   |   "sections": 1,
-[   8.40s]   |   "references": 0,
-[   8.40s]   |   "warnings": 0,
-[   8.40s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\equations"
-[   8.40s]   | }
-[   8.40s]   -> exit 0
-[   8.40s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\sections_refs.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\sections_refs
-[  10.39s]   | {
-[  10.39s]   |   "status": "success",
-[  10.39s]   |   "pages": 1,
-[  10.39s]   |   "blocks": 18,
-[  10.39s]   |   "chars": 1486,
-[  10.39s]   |   "tables": 0,
-[  10.39s]   |   "figures": 0,
-[  10.39s]   |   "sections": 5,
-[  10.39s]   |   "references": 4,
-[  10.39s]   |   "warnings": 0,
-[  10.39s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\sections_refs"
-[  10.39s]   | }
-[  10.39s]   -> exit 0
-[  10.39s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\scanned.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\scanned
-[  12.50s]   | {
-[  12.50s]   |   "status": "failed",
-[  12.50s]   |   "pages": 1,
-[  12.50s]   |   "blocks": 0,
-[  12.50s]   |   "chars": 0,
-[  12.50s]   |   "tables": 0,
-[  12.50s]   |   "figures": 1,
-[  12.50s]   |   "sections": 0,
-[  12.50s]   |   "references": 0,
-[  12.50s]   |   "warnings": 1,
-[  12.50s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\scanned"
-[  12.50s]   | }
-[  12.50s]   -> exit 2
+[   2.39s] == 3. parse every case
+[   2.39s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\two_column.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\two_column
+[   4.53s]   | {
+[   4.53s]   |   "status": "success",
+[   4.53s]   |   "pages": 2,
+[   4.53s]   |   "blocks": 21,
+[   4.53s]   |   "chars": 2417,
+[   4.53s]   |   "tables": 0,
+[   4.53s]   |   "figures": 0,
+[   4.53s]   |   "sections": 4,
+[   4.53s]   |   "references": 0,
+[   4.53s]   |   "warnings": 1,
+[   4.53s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\two_column"
+[   4.53s]   | }
+[   4.53s]   -> exit 0
+[   4.53s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\table_merged.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\table_merged
+[   6.80s]   | {
+[   6.80s]   |   "status": "success",
+[   6.80s]   |   "pages": 1,
+[   6.80s]   |   "blocks": 2,
+[   6.80s]   |   "chars": 199,
+[   6.80s]   |   "tables": 1,
+[   6.80s]   |   "figures": 0,
+[   6.80s]   |   "sections": 0,
+[   6.80s]   |   "references": 0,
+[   6.80s]   |   "warnings": 1,
+[   6.80s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\table_merged"
+[   6.80s]   | }
+[   6.80s]   -> exit 0
+[   6.80s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\equations.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\equations
+[   8.89s]   | {
+[   8.89s]   |   "status": "success",
+[   8.89s]   |   "pages": 1,
+[   8.89s]   |   "blocks": 7,
+[   8.89s]   |   "chars": 447,
+[   8.89s]   |   "tables": 0,
+[   8.89s]   |   "figures": 0,
+[   8.89s]   |   "sections": 1,
+[   8.89s]   |   "references": 0,
+[   8.89s]   |   "warnings": 0,
+[   8.89s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\equations"
+[   8.89s]   | }
+[   8.89s]   -> exit 0
+[   8.89s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\sections_refs.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\sections_refs
+[  11.02s]   | {
+[  11.02s]   |   "status": "success",
+[  11.02s]   |   "pages": 1,
+[  11.02s]   |   "blocks": 18,
+[  11.02s]   |   "chars": 1486,
+[  11.02s]   |   "tables": 0,
+[  11.02s]   |   "figures": 0,
+[  11.02s]   |   "sections": 6,
+[  11.02s]   |   "references": 4,
+[  11.02s]   |   "warnings": 0,
+[  11.02s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\sections_refs"
+[  11.02s]   | }
+[  11.02s]   -> exit 0
+[  11.02s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/pdfparse.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\bench\cases\scanned.pdf --out C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\scanned
+[  13.19s]   | {
+[  13.19s]   |   "status": "failed",
+[  13.19s]   |   "pages": 1,
+[  13.19s]   |   "blocks": 0,
+[  13.19s]   |   "chars": 0,
+[  13.19s]   |   "tables": 0,
+[  13.19s]   |   "figures": 1,
+[  13.19s]   |   "sections": 0,
+[  13.19s]   |   "references": 0,
+[  13.19s]   |   "warnings": 1,
+[  13.19s]   |   "out": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\scanned"
+[  13.19s]   | }
+[  13.19s]   -> exit 2
 
-[  12.50s] == 4. self check against the output contract
-[  12.50s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/selfcheck.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\two_column\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\table_merged\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\equations\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\sections_refs\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\scanned\result.json
-[  12.90s]   | {
-[  12.90s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\two_column\\result.json",
-[  12.90s]   |   "file_status": "success",
-[  12.90s]   |   "passed": 29,
-[  12.90s]   |   "failed": [],
-[  12.90s]   |   "warnings": [],
-[  12.90s]   |   "ok": true
-[  12.90s]   | }
-[  12.90s]   | {
-[  12.90s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\table_merged\\result.json",
-[  12.90s]   |   "file_status": "success",
-[  12.90s]   |   "passed": 27,
-[  12.90s]   |   "failed": [],
-[  12.90s]   |   "warnings": [],
-[  12.90s]   |   "ok": true
-[  12.90s]   | }
-[  12.90s]   | {
-[  12.90s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\equations\\result.json",
-[  12.90s]   |   "file_status": "success",
-[  12.90s]   |   "passed": 26,
-[  12.90s]   |   "failed": [],
-[  12.90s]   |   "warnings": [],
-[  12.90s]   |   "ok": true
-[  12.90s]   | }
-[  12.90s]   | {
-[  12.90s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\sections_refs\\result.json",
-[  12.90s]   |   "file_status": "success",
-[  12.90s]   |   "passed": 30,
-[  12.90s]   |   "failed": [],
-[  12.90s]   |   "warnings": [],
-[  12.90s]   |   "ok": true
-[  12.90s]   | }
-[  12.90s]   | {
-[  12.90s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\scanned\\result.json",
-[  12.90s]   |   "file_status": "failed",
-[  12.90s]   |   "passed": 25,
-[  12.90s]   |   "failed": [],
-[  12.90s]   |   "warnings": [],
-[  12.90s]   |   "ok": true
-[  12.90s]   | }
-[  12.90s]   -> exit 0
+[  13.19s] == 4. self check against the output contract
+[  13.19s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe scripts/selfcheck.py C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\two_column\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\table_merged\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\equations\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\sections_refs\result.json C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results\scanned\result.json
+[  13.63s]   | {
+[  13.63s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\two_column\\result.json",
+[  13.63s]   |   "file_status": "success",
+[  13.63s]   |   "passed": 29,
+[  13.63s]   |   "failed": [],
+[  13.63s]   |   "warnings": [],
+[  13.63s]   |   "ok": true
+[  13.63s]   | }
+[  13.63s]   | {
+[  13.63s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\table_merged\\result.json",
+[  13.63s]   |   "file_status": "success",
+[  13.63s]   |   "passed": 27,
+[  13.63s]   |   "failed": [],
+[  13.63s]   |   "warnings": [],
+[  13.63s]   |   "ok": true
+[  13.63s]   | }
+[  13.63s]   | {
+[  13.63s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\equations\\result.json",
+[  13.63s]   |   "file_status": "success",
+[  13.63s]   |   "passed": 26,
+[  13.63s]   |   "failed": [],
+[  13.63s]   |   "warnings": [],
+[  13.63s]   |   "ok": true
+[  13.63s]   | }
+[  13.63s]   | {
+[  13.63s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\sections_refs\\result.json",
+[  13.63s]   |   "file_status": "success",
+[  13.63s]   |   "passed": 31,
+[  13.63s]   |   "failed": [],
+[  13.63s]   |   "warnings": [],
+[  13.63s]   |   "ok": true
+[  13.63s]   | }
+[  13.63s]   | {
+[  13.63s]   |   "file": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\results\\scanned\\result.json",
+[  13.63s]   |   "file_status": "failed",
+[  13.63s]   |   "passed": 25,
+[  13.63s]   |   "failed": [],
+[  13.63s]   |   "warnings": [],
+[  13.63s]   |   "ok": true
+[  13.63s]   | }
+[  13.63s]   -> exit 0
 
-[  12.90s] == 5. compare against the naive baseline
-[  12.90s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe bench/evaluate.py --cases bench/cases --runs C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results --out bench/report
-[  13.65s]   | # Measured result (synthetic corpus)
-[  13.65s]   | 
-[  13.65s]   | Ground truth is authored, not judged. Baseline is the agent's default move:
-[  13.65s]   | `page.get_text("text")` straight out of PyMuPDF.
-[  13.65s]   | 
-[  13.65s]   | ## Reading order (two-column page, 10 marked paragraphs)
-[  13.65s]   | 
-[  13.65s]   | | extractor | inversions | adjacency errors | exact order | running-head leak |
-[  13.65s]   | |---|---|---|---|---|
-[  13.65s]   | | baseline `get_text` (stream order) | 4 | 5 | 0/1 | 1/1 |
-[  13.65s]   | | baseline `get_text(sort=True)` | 4 | 5 | 0/1 | 1/1 |
-[  13.65s]   | | this skill | 0 | 0 | 1/1 | 0/1 |
-[  13.65s]   | 
-[  13.65s]   | ## Table structure
-[  13.65s]   | 
-[  13.65s]   | | case | cell accuracy | structured rows |
-[  13.65s]   | |---|---|---|
-[  13.65s]   | | table-merged-header | 100.0% | True |
-[  13.65s]   | 
-[  13.65s]   | ## Equations
-[  13.65s]   | 
-[  13.65s]   | | case | skill: formula+label together | baseline: same | baseline: formula text visible anywhere |
-[  13.65s]   | |---|---|---|---|
-[  13.65s]   | | equations-greek | 3/3 | 0/3 | 3/3 |
-[  13.65s]   | 
-[  13.65s]   | ## Section hierarchy, bibliography, footnotes
-[  13.65s]   | 
-[  13.65s]   | | case | sections found/expected | levels match | refs found/expected | footnotes |
-[  13.65s]   | |---|---|---|---|---|
-[  13.65s]   | | single-column-structure | 5/6 | False | 4/4 | 1/1 |
-[  13.65s]   | 
-[  13.65s]   | ## Image-only page
-[  13.65s]   | 
-[  13.65s]   | The correct behaviour is to report the page as unread, not to invent text.
-[  13.65s]   | 
-[  13.65s]   | - status `failed`, characters `0`, uncertainty `no-text-layer`
-[  13.65s]   | 
-[  13.65s]   -> exit 0
+[  13.63s] == 5. compare against the naive baseline
+[  13.63s] $ C:\Users\lizongrui\.workbuddy\binaries\python\versions\3.13.12\python.exe bench/evaluate.py --cases bench/cases --runs C:\Users\lizongrui\WorkBuddy\2026-12-11-12-41-40\product-arena-08-3027d350\submission\results --out bench/report
+[  14.41s]   | # Measured result (synthetic corpus)
+[  14.41s]   | 
+[  14.41s]   | Ground truth is authored, not judged. Baseline is the agent's default move:
+[  14.41s]   | `page.get_text("text")` straight out of PyMuPDF.
+[  14.41s]   | 
+[  14.41s]   | ## Reading order (two-column page, 10 marked paragraphs)
+[  14.41s]   | 
+[  14.41s]   | | extractor | inversions | adjacency errors | exact order | running-head leak |
+[  14.41s]   | |---|---|---|---|---|
+[  14.41s]   | | baseline `get_text` (stream order) | 4 | 5 | 0/1 | 1/1 |
+[  14.41s]   | | baseline `get_text(sort=True)` | 4 | 5 | 0/1 | 1/1 |
+[  14.41s]   | | this skill | 0 | 0 | 1/1 | 0/1 |
+[  14.41s]   | 
+[  14.41s]   | ## Table structure
+[  14.41s]   | 
+[  14.41s]   | | case | cell accuracy | structured rows |
+[  14.41s]   | |---|---|---|
+[  14.41s]   | | table-merged-header | 100.0% | True |
+[  14.41s]   | 
+[  14.41s]   | ## Equations
+[  14.41s]   | 
+[  14.41s]   | | case | skill: formula+label together | baseline: same | baseline: formula text visible anywhere |
+[  14.41s]   | |---|---|---|---|
+[  14.41s]   | | equations-greek | 3/3 | 0/3 | 3/3 |
+[  14.41s]   | 
+[  14.41s]   | ## Section hierarchy, bibliography, footnotes
+[  14.41s]   | 
+[  14.41s]   | | case | sections found/expected | levels match | refs found/expected | footnotes |
+[  14.41s]   | |---|---|---|---|---|
+[  14.41s]   | | single-column-structure | 6/6 | True | 4/4 | 1/1 |
+[  14.41s]   | 
+[  14.41s]   | ## Image-only page
+[  14.41s]   | 
+[  14.41s]   | The correct behaviour is to report the page as unread, not to invent text.
+[  14.41s]   | 
+[  14.41s]   | - status `failed`, characters `0`, uncertainty `no-text-layer`
+[  14.41s]   | 
+[  14.41s]   -> exit 0
 
-[  13.65s] == 6. characterization
-[  13.66s] wrote characterization.json  (7 deviations, 5 failure modes)
-[  13.66s] wall time    13.7s
-[  13.66s] selfcheck    PASS
-[  13.66s] done
+[  14.41s] == 6. characterization
+[  14.42s] wrote characterization.json  (7 deviations, 5 failure modes)
+[  14.42s] wall time    14.4s
+[  14.42s] selfcheck    PASS
+[  14.42s] done

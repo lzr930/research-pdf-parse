@@ -63,7 +63,7 @@ python scripts/selfcheck.py parse/result.json          # 先验证据库，再�
 | | `arXiv:1512.03385v1`（ResNet / CVPR） | `arXiv:1706.03762v7`（Transformer / NeurIPS） |
 |---|---|---|
 | 状态 / 页数 | success，12 页 | success，15 页 |
-| 识别为双栏的页 | 12 页中 9 页 | 15 页中 2 页（其余本就是单栏） |
+| 识别为双栏的页 | 12 页中 10 页 | 15 页中 0 页（该文全文单栏，这是正确结果） |
 | 标题 | Deep Residual Learning for Image Recognition | Attention Is All You Need |
 | 作者 | 4 人全中 | 8 人全中，`∗`/`†` 标记保留 |
 | 章节 / 层级跳级 | 19 / 1 处 | 25 / 0 处 |
@@ -78,7 +78,7 @@ python scripts/selfcheck.py parse/result.json          # 先验证据库，再�
 - 每项样本量 n=1，100% 不等于"总是"。
 - 基线是常见默认路径，不是天花板；手写 XY-cut 会更强，但这个对照要说明的是默认路径的问题，不是极限。
 - 合成页的内容流被刻意写成"逐行跨页"（row-major），这确实是真实生产者会出现的行为，但不是唯一一种；若内容流本就是列优先，基线得分会更好、增益会更小。
-- 不计时。`run.json` 里的耗时含语料生成，不作为效率结论引用。
+- 不计时。两个耗时数字含义不同，别混着引用：`execution/run.json` 的 `wall_time_s`（≈14.5 s）是**复现一次**的耗时，含 5 个 PDF 的现场生成；打包清单 `arm_manifest.json` 里的 `execution.wall_time_s`（≈2046 s）是 **trace 的时间跨度**，即整个构建会话的长度。两个都不是效率结论。
 
 ## 提交材料清单
 

@@ -135,8 +135,8 @@
       "claim": "section hierarchy and bibliography split",
       "metric": "exact_match",
       "reference_value": "6 sections, 4 references, 1 footnote",
-      "actual_value": "5 sections, 4 references, 1 footnote",
-      "score": 0.5,
+      "actual_value": "6 sections, 4 references, 1 footnote",
+      "score": 1.0,
       "explanation": "levels compared element by element; raw text has no section objects, no reference split, no footnote objects",
       "evidence_artifact": "results/sections_refs/sections.json"
     },

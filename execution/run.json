@@ -1,7 +1,7 @@
 {
-  "started": "2026-12-11T05:24:24+00:00",
-  "finished": "2026-12-11T05:24:38+00:00",
-  "wall_time_s": 13.7,
+  "started": "2026-12-11T05:46:05+00:00",
+  "finished": "2026-12-11T05:46:19+00:00",
+  "wall_time_s": 14.4,
   "python": "3.13.14",
   "platform": "Windows-11-10.0.26300-SP0",
   "backend": {
@@ -21,19 +21,19 @@
   "selfcheck_ok": true,
   "cases": {
     "two_column": {
-      "result_sha256_16": "87c3ac645af7086c"
+      "result_sha256_16": "fba82b2783bc4d00"
     },
     "table_merged": {
-      "result_sha256_16": "215ef0fce1070517"
+      "result_sha256_16": "7cec148fab75783b"
     },
     "equations": {
-      "result_sha256_16": "bf569a354f495373"
+      "result_sha256_16": "d251aa6153f83dd2"
     },
     "sections_refs": {
-      "result_sha256_16": "a72f9771ea62c060"
+      "result_sha256_16": "0244baa11d50a7ed"
     },
     "scanned": {
-      "result_sha256_16": "06c92e523a50fcf1"
+      "result_sha256_16": "661e39551020239c"
     }
   },
   "harness": "reproduce.py",

@@ -27,7 +27,7 @@ Ground truth is authored, not judged. Baseline is the agent's default move:
 
 | case | sections found/expected | levels match | refs found/expected | footnotes |
 |---|---|---|---|---|
-| single-column-structure | 5/6 | False | 4/4 | 1/1 |
+| single-column-structure | 6/6 | True | 4/4 | 1/1 |
 
 ## Image-only page
 

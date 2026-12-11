@@ -37,7 +37,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable, Sequence
 
-VERSION = "1.2.0"
+VERSION = "1.2.1"
 CONTRACT = "research-pdf-parse/result@1"
 
 # --------------------------------------------------------------------------- #
@@ -294,6 +294,14 @@ def _gutter(lines: Sequence[Line], page_w: float) -> tuple[float, float] | None:
     """
     if len(lines) < 6:
         return None
+    # A page whose "lines" are scattered single words — a word-cloud diagram, a
+    # scatter of annotations — has no column structure: virtually none of the
+    # fragments is anywhere near a column width.  Sweeping coverage through it
+    # still finds a sparsest band, and fitting a gutter there manufactures a
+    # reading order the page never had.  Demand a real body-line population.
+    wide = sum(1 for l in lines if l.w >= 0.30 * page_w)
+    if wide < max(3, int(0.08 * len(lines))):
+        return None
     xs = sorted((l.x0, l.x1) for l in lines)
     lo = min(a for a, _ in xs)
     hi = max(b for _, b in xs)
@@ -457,26 +465,26 @@ def detect_columns(lines: Sequence[Line], page_w: float) -> int:
     columns would make `document.columns_per_page` lie to the reader."""
     if not lines:
         return 1
-    return 2 if _gutter(lines, page_w) is not None else 1
+    narrow = [l for l in lines if l.w <= page_w * 0.62]
+    return 2 if len(narrow) >= 6 and _gutter(narrow, page_w) is not None else 1
 
 
 def assign_columns(lines: Sequence[Line], page_w: float) -> None:
-    """Column id by geometry, independent of the reading order we computed."""
+    """Column id from the *same* gutter the reading order uses.
+
+    Splitting at page_w/2 unconditionally labels a single-column page 0/1/0/1…,
+    which makes `qc.column_switches` count geometry jitter rather than actual
+    left-right jumps in the reading order.  No gutter, one column.
+    """
     if not lines:
         return
-    body = [l for l in lines if l.w < page_w * 0.72]
-    if len(body) < 4:
+    narrow = [l for l in lines if l.w <= page_w * 0.62]
+    gutter = _gutter(narrow, page_w) if len(narrow) >= 6 else None
+    if gutter is None:
         for l in lines:
             l.col = 0
         return
-    xs = sorted(((l.x0 + l.x1) / 2.0) for l in body)
-    mid = page_w / 2.0
-    left = [x for x in xs if x < mid]
-    right = [x for x in xs if x >= mid]
-    if len(left) < len(body) * 0.2 or len(right) < len(body) * 0.2:
-        for l in lines:
-            l.col = 0
-        return
+    mid = (gutter[0] + gutter[1]) / 2.0
     for l in lines:
         l.col = 0 if ((l.x0 + l.x1) / 2.0) < mid else 1
 
@@ -913,6 +921,8 @@ NAME_MARKERS = "*\u2217\u2020\u2021\u00a7\u00b6"
 
 def _name_like(txt: str) -> bool:
     """A person line on a title page: words, initials, a trailing footnote mark."""
+    if HEADING_NUM_RE.match(txt.strip()):
+        return False                      # "1. Introduction" is a section, not a name
     core = txt.strip(NAME_MARKERS + " 0123456789,")
     if not (2 <= len(core) <= 80) or re.search(r"[.!?]$", core):
         return False
@@ -967,19 +977,24 @@ def build_front_matter(blocks: list[Block], page1_lines: list[Line],
         # legitimately place the right-hand names into the right column, i.e. after
         # the abstract.  Selecting by y keeps every name in the zone.
         lower = abs_y
+        guard = 6.0
         for b in first:
             if b.order <= title_block.order:
                 continue
             txt = b.text.strip()
             word = re.sub(r"[\d.\s]+", "", txt).strip(" .:").lower()
             if HEADING_NUM_RE.match(txt) or word in SECTION_WORDS:
-                lower = min(lower, b.bbox[1])
+                # The heading itself is the wall: stop *above* it, not six points
+                # into it, or the section title is swallowed as an author line.
+                lower = min(lower, b.bbox[1] - 2.0)
+                guard = 0.0
                 break
         zone = [b for b in first
                 if b.bbox[1] >= title_block.bbox[3] - 6
-                and b.bbox[1] <= lower + 6
+                and b.bbox[1] <= lower + guard
                 and len(b.text.strip()) <= 220
                 and not stamp(b)
+                and not HEADING_NUM_RE.match(b.text.strip())
                 and not b.text.strip().lower().startswith("abstract")]
         names, affils = [], []
         for b in zone:
@@ -1450,6 +1465,16 @@ def assemble(path: Path, case: dict | None = None, dpi: int = 300) -> dict[str, 
             b.kind = "figure-label"
             b.extras["in_figure"] = True
 
+    move_trailing_spans(blocks, body_size)
+    blocks.sort(key=lambda b: (b.page, b.bbox[1] if b.extras.get("trailing_span")
+                               else b.order, 1 if b.extras.get("trailing_span") else 0))
+    per_page2: dict[int, int] = {}
+    for k, b in enumerate(blocks):
+        idx = per_page2.get(b.page, 0)
+        b.order = idx
+        per_page2[b.page] = idx + 1
+        b.id = f"p{b.page}-b{k+1}"
+
     front = build_front_matter(blocks, [l for p in pages if p["index"] == 1 for l in p["lines"]],
                                ph1=ph_by_page.get(1, 842.0), body_ref=body_size,
                                body_w=(pages[0]["width"] if pages else 595.0))
@@ -1532,6 +1557,38 @@ def assemble(path: Path, case: dict | None = None, dpi: int = 300) -> dict[str, 
         "qc": qc,
         "plain_text": text_out,
     }
+
+
+def move_trailing_spans(blocks: list[Block], body_size: float) -> int:
+    """Move a bottom-of-page full-width element behind the columns.
+
+    Journals close a page with an Acknowledgements or a spanning footnote placed at
+    the left margin *below* both columns.  It has no wide line, so the gutter test
+    cannot see it as spanning, and column-major order puts it before the right
+    column.  It is only moved when it starts clearly below the right column AND with
+    a gap far larger than a line advance -- otherwise it is just the left column
+    continuing, and moving it would be a regression.
+    """
+    moved = 0
+    pages = sorted({b.page for b in blocks})
+    for pg in pages:
+        on_page = [b for b in blocks if b.page == pg]
+        right = [b for b in on_page if b.col == 1]
+        if not right:
+            continue
+        right_bottom = max(b.bbox[3] for b in right)
+        cands = [b for b in on_page if b.col == 0 and b.bbox[1] > right_bottom + 2]
+        if not cands:
+            continue
+        cands.sort(key=lambda b: b.bbox[1])
+        before = [b for b in on_page if b not in cands and b.bbox[1] < cands[0].bbox[1]]
+        gap = cands[0].bbox[1] - (max((b.bbox[3] for b in before), default=cands[0].bbox[1]))
+        if gap < max(10.0, 1.5 * body_size):
+            continue
+        for b in cands:
+            b.extras["trailing_span"] = True
+        moved += len(cands)
+    return moved
 
 
 def _latex_hint(text: str) -> str:
