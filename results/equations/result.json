@@ -3,12 +3,12 @@
   "generator": {
     "name": "research-pdf-parse",
     "version": "1.2.1",
-    "run_at": "2026-12-11T05:46:14+00:00"
+    "run_at": "2026-12-11T05:57:51+00:00"
   },
   "case_id": "equations",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\equations.pdf",
-    "sha256": "be4f154d5e4af7b5bd193a7500337cffd7cccede9d1eda8ea328ba1643a20b8f",
+    "sha256": "a07e4dd1b2052f86842004919a80833de9586832fd91ab3198da40d39ec3edd7",
     "bytes": 2104917,
     "backend": {
       "python": "3.13.14",

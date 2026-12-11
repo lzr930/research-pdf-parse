@@ -102,7 +102,12 @@ def table_accuracy(skill_tables: list[dict], expected_rows: list[list[str]]) -> 
 
 
 def evaluate(cases_dir: Path, out_dir: Path) -> dict:
-    manifest = json.loads((cases_dir / "expected.json").read_text(encoding="utf-8"))
+    truth = cases_dir / "expected.json"
+    if not truth.is_file():
+        raise SystemExit(f"missing {truth} — the corpus is generated, not checked in.\n"
+                         f"Run `python bench/make_cases.py` first (or `python src/reproduce.py`, "
+                         f"which generates the corpus, parses it and then scores it).")
+    manifest = json.loads(truth.read_text(encoding="utf-8"))
     results = {"cases": [], "summary": {}}
     for case in manifest["cases"]:
         pdf = cases_dir / case["file"]

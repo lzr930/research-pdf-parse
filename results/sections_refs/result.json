@@ -3,12 +3,12 @@
   "generator": {
     "name": "research-pdf-parse",
     "version": "1.2.1",
-    "run_at": "2026-12-11T05:46:16+00:00"
+    "run_at": "2026-12-11T05:57:53+00:00"
   },
   "case_id": "sections_refs",
   "input": {
     "path": "C:\\Users\\lizongrui\\WorkBuddy\\2026-12-11-12-41-40\\product-arena-08-3027d350\\submission\\bench\\cases\\sections_refs.pdf",
-    "sha256": "87d44cae0b27e496ee0f46c1508b5ce71788c501c2d3e8b8674f9b48e30cdbf4",
+    "sha256": "bcb1fd825d2965254cdf5aea09e9c1d493d33f996b7554ca2f02918c22e6f9cd",
     "bytes": 2108814,
     "backend": {
       "python": "3.13.14",
